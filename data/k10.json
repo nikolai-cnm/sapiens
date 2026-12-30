@@ -80,61 +80,61 @@
   },
   {
    "k": "Taktik",
-   "t": "Lån tillid af nogen, kunden allerede stoler på",
-   "text": "Kongens stempel sparede skomageren for at veje sølvet. Han behøvede ikke at stole på den fremmede, kun på garantien. En ny kunde står i samme situation over for dig.",
+   "t": "Lån tillid af nogen, folk allerede stoler på",
+   "text": "Kongens stempel gjorde, at skomageren ikke behøvede at veje sølvet eller stole på den fremmede. Han skulle bare stole på garantien. En fremmed bliver lettere troet, når en, man kender, står inde for ham.",
    "trin": [
-    "Skriv ned, hvad en ny kunde ikke selv kan kontrollere, før de køber.",
-    "Find en, der kan garantere for det, fx en kendt kunde eller en uafhængig måling.",
-    "Sæt garantien dér, hvor tvivlen opstår, og ikke kun på forsiden.",
-    "Få lov til at bruge navnet, og hold det, garantien lover."
+    "Skriv ned, hvad den anden ikke selv kan kontrollere.",
+    "Find en person, en måling eller en institution, der kan bekræfte det.",
+    "Vis bekræftelsen dér, hvor tvivlen opstår.",
+    "Pas på den, for et stempel, der lyver, mister sin værdi."
    ],
    "citat": "the mark on the coin is the signature of some political authority that guarantees the coin’s value"
   },
   {
    "k": "Taktik",
-   "t": "Vis, at andre allerede siger ja",
-   "text": "Penge kræver kun, at vi tror, at andre tror på dem. Den samme mekanisme får folk til at vælge det, andre har valgt. Den er kun ærlig, hvis de andre findes.",
+   "t": "Vær opmærksom på, hvorfor du tror på noget",
+   "text": "Vi tager imod penge, fordi vi regner med, at andre gør det samme. Den mekanisme er stærk, for den virker, uanset om tingen har værdi i sig selv. Den kan både skabe samarbejde og få os til at følge flokken.",
    "trin": [
-    "Saml de kunder, der ligner den næste kunde mest.",
-    "Skriv konkret, hvad de købte, og hvad der skete bagefter.",
-    "Vis det før prisen, når kunden overvejer dig.",
-    "Brug kun tal og udsagn, I kan dokumentere."
+    "Vælg noget, du tror på, og som mange andre også tror på.",
+    "Skriv ned, hvad du selv ved om det.",
+    "Skriv ned, hvad du kun tror, fordi andre gør det.",
+    "Afgør, om det er en aftale, der gavner alle, eller en mening, du bør undersøge."
    ],
    "citat": "religion asks us to believe in something, money asks us to believe that other people believe in something"
   },
   {
    "k": "Taktik",
-   "t": "Fjern regnestykket for kunden",
-   "text": "Byttehandlen gik i stå, fordi hver handel krævede en ny beregning. Et tilbud med mange varianter, tillæg og undtagelser gør det samme ved en kunde i dag.",
+   "t": "Gør det let at sammenligne",
+   "text": "Byttehandlen gik i stå, fordi hver handel krævede et nyt regnestykke. Med 1.000 varer var der næsten en halv million bytteforhold. Penge gav alle ting det samme mål, og så blev det let at vælge.",
    "trin": [
-    "Tæl, hvor mange valg kunden skal tage, før prisen er klar.",
-    "Saml dem i højst tre pakker med hver sin faste pris.",
-    "Brug den samme måleenhed i alle tre, så de kan sammenlignes.",
-    "Lad en udenforstående forklare forskellen, og ret, hvis det ikke lykkes."
+    "Skriv de muligheder op, der skal vælges imellem.",
+    "Find ét mål, som alle kan vurderes på.",
+    "Fjern de muligheder, der næsten er ens.",
+    "Lad en anden forklare forskellen, og gør det enklere, hvis det ikke lykkes."
    ],
    "citat": "every day the shoemaker and the apple grower will have to learn anew the relative prices of dozens of commodities"
   },
   {
    "k": "Taktik",
    "t": "Skriv listen over det, der ikke er til salg",
-   "text": "Harari beskriver, hvordan penge siver ind, hvor ære og loyalitet før satte grænsen. En virksomhed opdager tit først grænsen, når der ligger et godt tilbud på bordet. Så er det svært at tænke klart.",
+   "text": "Harari beskriver, hvordan penge siver ind dér, hvor ære, loyalitet og kærlighed før satte grænsen. Når fristelsen allerede ligger på bordet, er det svært at tænke klart. Derfor skal grænsen være kendt på forhånd.",
    "trin": [
-    "Skriv tre ting, I ikke vil gøre, uanset hvad det betaler.",
-    "Giv hver af dem et konkret eksempel fra jeres egen branche.",
-    "Aftal, hvem der skal spørges, hvis nogen vil fravige listen.",
-    "Tag listen frem, næste gang en stor ordre gør jer i tvivl."
+    "Skriv tre ting ned, du ikke vil gøre for penge.",
+    "Giv hver af dem et konkret eksempel.",
+    "Fortæl dem til en, der må minde dig om dem.",
+    "Tag listen frem, næste gang du er i tvivl."
    ],
    "citat": "Even if the market offers a good price, certain things just aren’t done."
   },
   {
    "k": "Taktik",
    "t": "Byg en relation, der holder uden betaling",
-   "text": "Penge får fremmede til at samarbejde, men tilliden ligger i mønten. Forsvinder pengene, forsvinder tilliden også. Et kundeforhold, der kun består af fakturaer, er derfor skrøbeligt.",
+   "text": "Penge får fremmede til at samarbejde, men tilliden ligger i mønten og ikke i mennesket. Forsvinder pengene, forsvinder tilliden også. Derfor er der brug for forhold, der hviler på noget andet.",
    "trin": [
-    "Find de tre kunder, I helst vil beholde.",
-    "Spørg, om de ville ringe til jer om et problem, I ikke kan fakturere for.",
-    "Hjælp dem med én ting i år, som ikke står i aftalen.",
-    "Hold fast kontakt, også når der ikke er noget at sælge."
+    "Skriv ned, hvem der ville hjælpe dig, hvis du ikke kunne betale.",
+    "Vælg en relation, der i dag mest handler om bytte.",
+    "Hjælp med noget uden at bede om noget igen.",
+    "Hold kontakten, også når ingen af jer har brug for noget."
    ],
    "citat": "If they run out of coins, we run out of trust."
   }

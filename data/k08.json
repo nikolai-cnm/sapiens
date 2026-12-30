@@ -106,61 +106,61 @@
   },
   {
    "k": "Taktik",
-   "t": "Led efter den onde cirkel bag dine tal",
-   "text": "Fordommene mod sorte bankansatte blev »bevist« af, at der ingen var. Statistikken målte forhindringen og ikke evnerne. Den samme fejl kan ligge i tal om ansøgere, kunder eller ansatte.",
+   "t": "Led efter den onde cirkel bag tallene",
+   "text": "Sorte amerikanere blev holdt ude af de gode job, og bagefter blev fraværet brugt som bevis på, at de ikke duede. Statistikken målte forhindringen og ikke evnerne. Et tal kan være rigtigt og forklaringen helt forkert.",
    "trin": [
-    "Find en gruppe, der er næsten fraværende hos jer, fx blandt ledere eller kunder.",
+    "Find en gruppe, der næsten ikke er til stede et sted, du kender.",
     "Skriv den forklaring ned, folk plejer at give.",
-    "Undersøg, om jeres egne krav, kanaler eller vaner kan have holdt gruppen ude.",
-    "Fjern én forhindring, og mål igen efter et halvt år."
+    "Undersøg, om regler, vaner eller fordomme har holdt gruppen ude.",
+    "Fjern én forhindring, og se, om billedet ændrer sig."
    ],
    "citat": "Unjust discrimination often gets worse, not better, with time."
   },
   {
    "k": "Taktik",
-   "t": "Skriv ned, hvornår en regel opstod",
-   "text": "Hierarkier begynder tit med en tilfældighed og bliver siden forklaret som noget naturligt. Det sker også i en virksomhed, når ingen længere husker, hvorfor noget er, som det er.",
+   "t": "Find ud af, hvornår reglen opstod",
+   "text": "Hierarkier begynder tit med en tilfældighed og bliver siden forklaret som noget naturligt. Kasterne blev en del af religionen, og så kom de til at ligne en evig orden.",
    "trin": [
-    "Vælg en fast regel om titler, løn eller hvem der må beslutte.",
-    "Find ud af, hvem der indførte den, og hvilket problem den løste.",
-    "Spørg, om problemet stadig findes, og hvem der har fordel af reglen nu.",
-    "Behold den med en ny begrundelse, eller afskaf den."
+    "Vælg en rangorden eller regel, som alle tager for givet.",
+    "Find ud af, hvem der indførte den, og hvorfor.",
+    "Spørg, hvem der har fordel af den i dag.",
+    "Behold den med en ny begrundelse, eller arbejd for at få den ændret."
    ],
    "citat": "every imagined hierarchy disavows its fictional origins and claims to be natural and inevitable"
   },
   {
    "k": "Taktik",
    "t": "Skil »kan ikke« fra »må ikke«",
-   "text": "Når nogen kalder noget unaturligt, taler de som regel om en vane eller et forbud. Det, der virkelig er umuligt, behøver ingen at forbyde. Den skelnen er nyttig, når du får at vide, at sådan gør man ikke i branchen.",
+   "text": "Når nogen kalder noget unaturligt, taler de ifølge Harari om kultur og ikke om biologi. Det, der virkelig er umuligt, behøver ingen at forbyde. Et forbud er derfor et tegn på, at det godt kan lade sig gøre.",
    "trin": [
-    "Skriv tre ting ned, som »man ikke gør« i din branche.",
-    "Marker, om grænsen er fysisk, juridisk eller bare en vane.",
-    "Tag en af vanerne, og find ud af, hvad der sker, hvis I bryder den.",
-    "Prøv det med en enkelt kunde, der er med på det."
+    "Skriv tre ting ned, som »man ikke gør«.",
+    "Marker, om grænsen er en naturlov, en lov eller en vane.",
+    "Find ud af, hvem vanen beskytter, og hvem den holder ude.",
+    "Prøv i lille skala at bryde en vane, der ikke gavner nogen."
    ],
    "citat": "Biology enables, Culture forbids."
   },
   {
    "k": "Taktik",
    "t": "Giv talentet øvetid, før du bedømmer det",
-   "text": "Harry Potter kunne ingenting på sin første dag. Evner skal opdages og trænes, og derfor siger en tidlig præstation mest om, hvem der allerede har haft chancen for at øve sig.",
+   "text": "Harry Potter kunne ingenting, da han kom til Hogwarts. Evner skal opdages og trænes, og ikke alle får chancen. En tidlig præstation siger derfor mest om, hvem der allerede har øvet sig.",
    "trin": [
-    "Del opgaverne op i dem, man skal kunne på forhånd, og dem, man kan lære her.",
-    "Giv en ny medarbejder en rigtig opgave og en fast person at spørge.",
-    "Aftal, hvad der skal være bedre efter tre måneder.",
-    "Bedøm fremgangen og ikke kun niveauet på dag ét."
+    "Spørg, hvilken øvelse personen har haft indtil nu.",
+    "Giv en rigtig opgave og en fast person at spørge.",
+    "Aftal, hvad der skal være blevet bedre efter en periode.",
+    "Bedøm fremgangen og ikke kun niveauet på den første dag."
    ],
    "citat": "Not all people get the same chance to cultivate and refine their abilities."
   },
   {
    "k": "Taktik",
-   "t": "Vælg lederen, der kan samle folk",
-   "text": "Augustus byggede et stabilt rige uden at være en god general. Harari beskriver en krig som et kæmpe samarbejde, hvor en aggressiv leder tit er det dårligste valg. Et stort projekt ligner den beskrivelse.",
+   "t": "Vælg den leder, der kan samle folk",
+   "text": "Augustus skabte et stabilt imperium uden at være en stor general. Harari beskriver krig som et kæmpe samarbejde, hvor en aggressiv leder tit er det dårligste valg. Store opgaver kræver en, der kan forstå andre.",
    "trin": [
-    "Skriv op, hvem projektet er afhængigt af, både ude og inde.",
-    "Spørg om hver kandidat: Hvornår har du sidst fået to uenige parter til at blive enige?",
-    "Tal med nogen, der har været uenig med kandidaten.",
-    "Lad svarene veje tungere end selvsikkerheden til samtalen."
+    "Skriv op, hvem opgaven er afhængig af.",
+    "Spørg, hvornår kandidaten sidst fik to uenige parter til at finde sammen.",
+    "Tal med en, der har været uenig med personen.",
+    "Lad svarene veje tungere end en selvsikker fremtoning."
    ],
    "citat": "Much better is a cooperative person who knows how to appease"
   }

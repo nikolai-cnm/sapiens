@@ -101,61 +101,61 @@
   },
   {
    "k": "Taktik",
-   "t": "Begynd mødet med det, I ikke ved",
-   "text": "Middelalderens traditioner manglede ikke svar, for de spørgsmål, de ikke kunne besvare, blev kaldt ligegyldige. Det sker også i virksomheder: »Det kan man ikke måle« betyder tit, at ingen har prøvet.",
+   "t": "Begynd med det, ingen ved",
+   "text": "De gamle traditioner manglede ikke svar, for det, de ikke kunne besvare, blev kaldt ligegyldigt. Den moderne videnskab tog fart, da den indrømmede, at den manglede svar på noget vigtigt.",
    "trin": [
-    "Bed alle skrive ét vigtigt spørgsmål, som ingen i rummet kan svare på.",
-    "Vælg det, der ville ændre mest, hvis I kendte svaret.",
-    "Aftal den mindste undersøgelse, der gør jer klogere.",
-    "Sæt en dato, hvor svaret bliver lagt frem, også hvis det er pinligt."
+    "Skriv ét vigtigt spørgsmål ned, som du ikke kan svare på.",
+    "Tjek, om du har kaldt det ligegyldigt, fordi det er svært.",
+    "Find den mindste undersøgelse, der kan gøre dig klogere.",
+    "Sæt en dato, hvor du ser på svaret, også hvis det er ubehageligt."
    ],
    "citat": "The willingness to admit ignorance has made modern science more dynamic, supple and inquisitive"
   },
   {
    "k": "Taktik",
    "t": "Forudsig gruppen, når du ikke kan forudsige den enkelte",
-   "text": "De skotske præster kunne ikke vide, hvem der døde næste år, men de kunne regne ud hvor mange. På samme måde kan du ikke vide, om netop denne kunde køber. Ud af hundrede henvendelser kan du komme tæt på.",
+   "text": "De skotske præster kunne ikke vide, hvem der ville dø næste år. De kunne derimod beregne ret præcist, hvor mange. Det, der er uforudsigeligt én gang, kan være forudsigeligt over mange.",
    "trin": [
-    "Find tallene for de seneste hundrede henvendelser.",
-    "Regn ud, hvor mange der blev til møder, og hvor mange der købte.",
-    "Brug andelene til at lægge budget for næste kvartal.",
-    "Sammenlign med det virkelige tal, og ret modellen i stedet for at bortforklare forskellen."
+    "Find mange tilfælde, der ligner det, du er i tvivl om.",
+    "Tæl, hvor ofte hvert udfald skete.",
+    "Brug andelen som dit udgangspunkt i stedet for mavefornemmelsen.",
+    "Sammenlign med det, der sker, og ret tallet til."
    ],
    "citat": "it was possible to predict with great accuracy the average outcome of many similar events"
   },
   {
    "k": "Taktik",
    "t": "Spørg, hvad en ny viden sætter dig i stand til",
-   "text": "Bacons idé var at koble viden sammen med handling. En rapport kan være helt korrekt og alligevel ikke flytte noget, fordi ingen gør noget anderledes bagefter.",
+   "text": "Francis Bacon koblede viden sammen med magt, og Harari udlægger det sådan, at en teori skal bedømmes på, hvad den gør os i stand til. Viden kan være rigtig og alligevel ikke ændre noget.",
    "trin": [
-    "Skriv den beslutning ned, som analysen skal hjælpe med, før du bestiller den.",
-    "Bestem, hvad I gør ved et højt tal, og hvad I gør ved et lavt.",
-    "Er svaret det samme i begge tilfælde, så drop analysen.",
-    "Notér bagefter, hvad I faktisk ændrede."
+    "Skriv ned, hvilken beslutning den nye viden skal hjælpe med.",
+    "Bestem, hvad du gør ved hvert af de mulige svar.",
+    "Er handlingen den samme uanset svaret, så led efter et bedre spørgsmål.",
+    "Notér bagefter, hvad du faktisk gjorde anderledes."
    ],
    "citat": "The real test is utility."
   },
   {
    "k": "Taktik",
-   "t": "Led efter krudtet, I bruger til fyrværkeri",
-   "text": "Kineserne havde krudtet i hundredvis af år, før det blev afgørende i krig, fordi ingen tænkte på at bruge det sådan. En virksomhed kan også ligge inde med noget værdifuldt, som kun bliver brugt til småting.",
+   "t": "Led efter krudtet, der bliver brugt til fyrværkeri",
+   "text": "Kineserne havde krudtet i hundredvis af år, før det blev afgørende i krig, for det blev mest brugt til fyrværkeri. En opdagelse siger ikke selv, hvad den kan bruges til. Nogen skal stille spørgsmålet.",
    "trin": [
-    "Lav en liste over data, optagelser og metoder, som I allerede har.",
-    "Skriv ved hver, hvad den bliver brugt til i dag.",
-    "Lad en, der ikke arbejder med den, foreslå tre andre anvendelser.",
-    "Giv én person ansvar og tid til at afprøve den bedste."
+    "Lav en liste over evner, viden og ting, du allerede har.",
+    "Skriv ved hver, hvad den bliver brugt til nu.",
+    "Bed en, der ser på det med friske øjne, foreslå tre andre anvendelser.",
+    "Afprøv den bedste, og overvej også, om den kan gøre skade."
    ],
    "citat": "the Chinese used the new compound mainly for firecrackers"
   },
   {
    "k": "Taktik",
    "t": "Følg pengene, før du stoler på undersøgelsen",
-   "text": "Forskning bliver som regel betalt af nogen, der håber på en bestemt nytte. Resultatet kan godt være rigtigt. Men pengene bestemmer, hvilke spørgsmål der bliver stillet, og hvilke der aldrig bliver.",
+   "text": "Forskning bliver som regel betalt af nogen, der håber på en politisk, økonomisk eller religiøs gevinst. Resultatet kan godt være rigtigt. Men pengene afgør, hvilke spørgsmål der bliver stillet.",
    "trin": [
-    "Find ud af, hvem der har betalt, og hvad de sælger.",
-    "Skriv det spørgsmål ned, som undersøgelsen ikke stiller.",
-    "Led efter en kilde, der er betalt af en anden slags afsender.",
-    "Når du selv bruger tallet, så skriv, hvor det kommer fra."
+    "Find ud af, hvem der har betalt.",
+    "Spørg, hvilket svar de håbede på.",
+    "Skriv det spørgsmål ned, som ikke bliver stillet.",
+    "Led efter en kilde med en anden interesse, før du konkluderer."
    ],
    "citat": "Most scientific studies are funded because somebody believes they can help attain some political, economic or religious goal."
   }

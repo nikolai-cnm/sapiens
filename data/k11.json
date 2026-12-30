@@ -92,11 +92,11 @@
   {
    "k": "Taktik",
    "t": "Gør nye folk til »os« med det samme",
-   "text": "Rom lod de erobrede vente i generationer på at høre til. Claudius måtte minde senatorerne om, at de selv engang var de nye. I en virksomhed, der ansætter eller lægger afdelinger sammen, kan ventetiden også blive lang.",
+   "text": "Rom lod de erobrede vente i generationer på at høre til. Claudius måtte minde senatorerne om, at deres egne slægter også engang var fremmede. Dem, der er kommet indenfor, glemmer hurtigt, hvordan det var udenfor.",
    "trin": [
-    "Spørg de senest ankomne, hvornår de sidst følte sig som gæster.",
-    "Find de møder, beslutninger og interne vittigheder, de står udenfor.",
-    "Giv dem en rigtig beslutning at tage inden for den første måned.",
+    "Spørg de nyeste, hvornår de sidst følte sig som gæster.",
+    "Find de beslutninger, vaner og vittigheder, de står uden for.",
+    "Giv dem et rigtigt ansvar tidligt.",
     "Lad en af de gamle fortælle om sin egen første tid."
    ],
    "citat": "Rulers and ruled alike came to see ‘them’ as ‘us’."
@@ -104,48 +104,48 @@
   {
    "k": "Taktik",
    "t": "Vær mistænksom over for »det er for din egen skyld«",
-   "text": "Næsten alle imperier har ment, at de gjorde de erobrede en tjeneste. De fleste troede på det selv, og det gjorde det sværere at opdage skaden. Tjek dit eget budskab på samme måde, når du ændrer noget for kunder eller ansatte.",
+   "text": "Mange imperier mente, at de gjorde de erobrede en tjeneste. De fleste troede på det selv, og det gjorde det sværere at se skaden. Gode hensigter er derfor ikke bevis på, at man gør noget godt.",
    "trin": [
     "Skriv den begrundelse, du giver dem, der bliver berørt.",
-    "Skriv ved siden af, hvad du selv får ud af ændringen.",
-    "Spørg dem, om de ville have valgt den, hvis de selv bestemte.",
-    "Sig din egen fordel højt, når du præsenterer ændringen."
+    "Skriv ved siden af, hvad du selv får ud af det.",
+    "Spørg dem, om de ville have valgt det selv.",
+    "Sig din egen fordel højt, og lav planen om, hvis svaret er nej."
    ],
    "citat": "most imperial elites earnestly believed that they were working for the general welfare of all the empires inhabitants"
   },
   {
    "k": "Taktik",
-   "t": "Saml det, der gør hverdagen besværlig",
-   "text": "Et rige med forskellige love, skrifter og mønter i hvert distrikt var næsten umuligt at styre. Et fælles system gjorde det lettere. Pointen gælder det praktiske og er ikke et argument for at gøre alle ens.",
+   "t": "Gør det praktiske fælles, og lad resten være",
+   "text": "Et rige med forskellige love, skrifter og mønter i hvert distrikt var svært at styre. Et fælles system gjorde det lettere. Men imperierne gik videre og pressede også deres kultur ned over folk, og det gjorde ondt.",
    "trin": [
-    "Find de opgaver, som hver person eller afdeling løser på sin egen måde.",
-    "Vælg de to, hvor forskellene koster mest tid eller giver flest fejl.",
-    "Lav én fælles skabelon sammen med dem, der bruger den.",
-    "Lad resten være forskelligt, hvis det ikke skader nogen."
+    "Find det, som alle gør på hver sin måde.",
+    "Vælg de to steder, hvor forskellene giver mest besvær.",
+    "Lav én fælles løsning sammen med dem, der skal bruge den.",
+    "Lad resten være forskelligt, når det ikke skader nogen."
    ],
    "citat": "Standardisation was a boon to emperors."
   },
   {
    "k": "Taktik",
-   "t": "Tag de bedste ideer hjem, og sig, hvor de er fra",
-   "text": "Roms kultur var næsten lige så græsk som romersk. Imperierne lånte frit af de folk, de herskede over. Du kan gøre det samme uden at erobre nogen.",
+   "t": "Tag de bedste ideer til dig, og sig, hvor de er fra",
+   "text": "Roms kultur var næsten lige så græsk som romersk. Imperierne lånte frit af de folk, de herskede over. Du kan lære af andre uden at erobre dem og uden at skjule, hvem du har lært det af.",
    "trin": [
-    "Vælg et problem, og find to brancher, der løser det bedre end jer.",
-    "Tal med nogen derfra om, hvordan de gør i praksis.",
-    "Tilpas én metode til jeres egen hverdag, og prøv den.",
-    "Fortæl åbent, hvem I har lært den af."
+    "Vælg et problem, du sidder fast i.",
+    "Find nogen med en helt anden baggrund, som løser det bedre.",
+    "Prøv én af deres metoder, og tilpas den.",
+    "Fortæl åbent, hvor den kommer fra."
    ],
    "citat": "empires have begot hybrid civilisations that absorbed much from their subject peoples"
   },
   {
    "k": "Taktik",
    "t": "Spørg, hvem der har skrevet historien",
-   "text": "Vi kender kun Numantia fra romerne, og Calgacus' tale er sandsynligvis digtet af en romer. En case, en markedsanalyse eller en intern forklaring er også skrevet af nogen med en interesse.",
+   "text": "Vi kender kun Numantia fra romerne, og Calgacus' tale er sandsynligvis digtet af en romer. Selv taberens stemme kan være skrevet af vinderen. Enhver fortælling har en afsender.",
    "trin": [
-    "Notér, hvem der har skrevet kilden, og hvad de får ud af den.",
-    "Find den part, der ikke kommer til orde, fx den kunde, der sagde op.",
-    "Hør deres version, før du drager en konklusion.",
-    "Skriv begge versioner ned, hvis de ikke passer sammen."
+    "Notér, hvem der fortæller, og hvad de får ud af det.",
+    "Find den part, der ikke kommer til orde.",
+    "Opsøg deres version, før du konkluderer.",
+    "Behold begge versioner, hvis de ikke passer sammen."
    ],
    "citat": "Even its story has reached us thanks only to the writings of Roman historians."
   }

@@ -92,61 +92,61 @@
   },
   {
    "k": "Taktik",
-   "t": "Find ud af, hvem i toppen der faktisk tror på det",
-   "text": "En orden holder kun, hvis eliten og vagterne selv tror på den. Det gælder også firmaets værdier. Medarbejderne ser, hvad lederen gør, når det koster noget.",
+   "t": "Tjek, om dem i toppen selv tror på det",
+   "text": "Harari skriver, at en orden ikke kan holdes oppe med vold alene. En del af eliten og vagterne skal tro på den. Andre ser hurtigt, om de, der taler om en værdi, også selv betaler prisen for den.",
    "trin": [
-    "Skriv jeres vigtigste løfte til kunderne ned.",
-    "Find den seneste gang, det var dyrt at holde det, og se, hvad I valgte.",
-    "Spørg hver leder for sig, hvorfor løftet betyder noget.",
-    "Drop løftet, eller lav det om, hvis ingen kan svare med egne ord."
+    "Skriv den vigtigste værdi ned, som I siger, I har.",
+    "Find den seneste gang, det var svært at følge den.",
+    "Se på, hvad de ansvarlige gjorde.",
+    "Lav værdien om, eller begynd at leve efter den."
    ],
    "citat": "cynics don’t build empires"
   },
   {
    "k": "Taktik",
-   "t": "Byg værdien ind i væggene",
-   "text": "Teenageværelset lærer barnet noget, uden at nogen siger det. Rum, skabeloner og faste møder virker på samme måde. Står der ét i præsentationen og noget andet i kalenderen, tror folk på kalenderen.",
+   "t": "Byg værdien ind i omgivelserne",
+   "text": "Teenageværelset lærer barnet, at det er et selvstændigt menneske, uden at nogen siger det. Den store sal lærte baronens søn, at andres blik bestemte hans værd. Rum og faste rutiner former det, vi tror på.",
    "trin": [
-    "Vælg én værdi, som I gerne vil kendes på.",
-    "Gå en almindelig dag igennem, og find de steder, hvor indretning eller rutiner siger det modsatte.",
-    "Lav ét af dem om, så det rigtige bliver det letteste at gøre.",
-    "Spørg en ny medarbejder efter en måned, hvad der er vigtigt her."
+    "Vælg én værdi, du gerne vil have til at fylde mere.",
+    "Gå en almindelig dag igennem, og find det, der trækker den modsatte vej.",
+    "Lav ét sted eller én rutine om, så det rigtige bliver det letteste.",
+    "Spørg en, der kommer udefra, hvad stedet fortæller."
    ],
    "citat": "it can be woven into the material reality around us, and even set in stone"
   },
   {
    "k": "Taktik",
-   "t": "Sælg den oplevelse, kunden allerede tror på",
-   "text": "Turistbranchen sælger ikke hotelværelser, fordi folk drømmer om noget andet. Kundens ønske er formet af fortællinger, der var der før dig. Forstår du dem, kan du beskrive produktet i kundens egne billeder.",
+   "t": "Find den fortælling, der ligger bag et ønske",
+   "text": "Den, der drømmer om en rejse, drømmer sjældent om flysædet. Romantikken har lært os at søge oplevelser, og forbrugerismen (consumerism) har lært os at købe dem. Bag et ønske om en ting ligger der som regel en fortælling om et liv.",
    "trin": [
-    "Spørg fem kunder, hvad de håbede ville blive anderledes, da de købte.",
-    "Find den fælles forestilling bag svarene, fx frihed, tryghed eller status.",
-    "Skriv overskriften om den, og lad produktet være vejen dertil.",
-    "Tjek, at produktet faktisk leverer det, du beskriver."
+    "Vælg et ønske hos dig selv eller andre.",
+    "Spørg, hvad det skal føre til, og bliv ved, til svaret ikke længere er en ting.",
+    "Find den fortælling, svaret bygger på, fx frihed, tryghed eller status.",
+    "Spørg, om der er en enklere eller bedre måde at opfylde det på."
    ],
    "citat": "The tourism industry does not sell flight tickets and hotel bedrooms. It sells experiences."
   },
   {
    "k": "Taktik",
    "t": "Spørg, hvor ønsket kommer fra, før du bygger pyramiden",
-   "text": "De fleste bruger livet på at bygge en pyramide, som deres tid har lært dem at ønske sig. Det kan være huset, titlen eller et firma af en bestemt størrelse.",
+   "text": "De fleste bruger livet på at bygge en pyramide, som deres tid har lært dem at ønske sig. I Egypten var det en grav, og i dag er det noget andet. Få spørger, hvem der gav dem ideen.",
    "trin": [
     "Skriv det mål ned, du arbejder hårdest for.",
-    "Skriv, hvor du første gang så det, og hvem der også ønsker det.",
+    "Skriv, hvor du første gang mødte det, og hvem der også ønsker det.",
     "Spørg dig selv, om du stadig ville ønske det, hvis ingen måtte få det at vide.",
-    "Behold målet, hvis svaret er ja. Ellers brug tiden på noget andet i en måned."
+    "Behold målet, hvis svaret er ja. Prøv ellers at lade det ligge i en måned."
    ],
    "citat": "Few question the myths that cause us to desire the pyramid in the first place."
   },
   {
    "k": "Taktik",
    "t": "Kom med en ny fortælling, når du vil af med den gamle",
-   "text": "Det nytter ikke, at én person holder op med at tro. En orden bliver kun skiftet ud, når mange tror på en anden. Det gælder også »sådan gør vi her«.",
+   "text": "En forestillet orden forsvinder ikke, fordi én person holder op med at tro på den. Den bliver kun skiftet ud, når mange tror på en anden. Kritik alene er derfor sjældent nok.",
    "trin": [
-    "Skriv den sætning, der holder den gamle vane i live.",
-    "Skriv en ny sætning, der forklarer, hvorfor det nye er bedre for dem, der skal gøre det.",
+    "Skriv den forestilling ned, der holder det gamle i live.",
+    "Skriv, hvad folk skal tro på i stedet, og hvorfor det er bedre for dem.",
     "Få tre personer, som andre lytter til, med på den først.",
-    "Vis et konkret resultat, før du beder resten om at følge med."
+    "Vis, at det nye virker, før du beder resten om at følge med."
    ],
    "citat": "in order to change an existing imagined order, we must first believe in an alternative imagined order"
   }

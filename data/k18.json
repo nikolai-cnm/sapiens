@@ -92,60 +92,60 @@
   {
    "k": "Taktik",
    "t": "Find din maskine nummer fem",
-   "text": "Skomageren kunne komme for sent, uden at det ramte nogen. På samlebåndet kunne én mand stoppe alle. Jo mere I deler arbejdet op, jo flere venter på den samme person.",
+   "text": "Skomageren kunne komme for sent, uden at det ramte nogen. På samlebåndet kunne én mand stoppe alle. Jo mere arbejdet er delt op, jo flere venter på den samme person.",
    "trin": [
-    "Tegn vejen fra ordre til levering, og skriv navn på hvert led.",
-    "Marker de led, hvor kun én person kan udføre arbejdet.",
-    "Spørg ved hvert, hvor længe resten kan arbejde videre, hvis personen er væk i en uge.",
-    "Oplær en afløser i det led, der stopper flest."
+    "Tegn alle trin i noget, der skal gøres fra start til slut.",
+    "Marker de trin, hvor kun én person eller ting kan udføre det.",
+    "Spørg, hvor længe resten kan fortsætte, hvis det led mangler.",
+    "Lav en reserve til det led, der stopper mest."
    ],
    "citat": "If the worker who operates machine no. 5 has overslept, it stalls all the other machines."
   },
   {
    "k": "Taktik",
    "t": "Tæl ofrene, før du vælger, hvad du frygter",
-   "text": "Krig og terror fylder i nyhederne, men i 2002 kostede selvmord flere liv end krig og voldskriminalitet tilsammen. I en virksomhed får den højlydte klage også mere opmærksomhed end det stille tab.",
+   "text": "Krig og terror fylder i vores bevidsthed, men i 2002 kostede selvmord flere liv end krig og voldskriminalitet tilsammen. Det mest synlige er ikke altid det farligste.",
    "trin": [
-    "Skriv de tre problemer ned, I taler mest om.",
-    "Find for hvert, hvor tit det er sket det seneste år, og hvad det har kostet.",
-    "Gør det samme for tre problemer, ingen taler om, fx kunder der forsvinder uden at klage.",
-    "Fordel tiden efter tallene."
+    "Skriv de tre ting ned, du bekymrer dig mest om.",
+    "Find ud af, hvor ofte de sker, og hvor alvorlige de er.",
+    "Gør det samme med tre problemer, som ingen taler om.",
+    "Fordel din opmærksomhed efter svarene."
    ],
    "citat": "we need to examine mass statistics rather than individual stories"
   },
   {
    "k": "Taktik",
-   "t": "Byg fællesskab om det, kunderne allerede er",
-   "text": "En forbrugerstamme samles om noget, som folk bruger til at vise, hvem de er. Det kan give et brand stor tiltrækning. Det kan også udnytte ensomme mennesker, så fællesskabet skal give dem noget igen.",
+   "t": "Se, hvilke stammer du hører til",
+   "text": "Markedet samler folk i forbrugerstammer (consumer tribes), hvor de viser, hvem de er, gennem det, de køber. Fællesskabet kan føles stærkt, selv om medlemmerne aldrig har mødt hinanden.",
    "trin": [
-    "Spørg fem gode kunder, hvad det siger om dem, at de bruger jer.",
-    "Find det, de har til fælles ud over produktet, fx et fag eller en holdning.",
-    "Giv dem et sted eller en anledning til at møde hinanden.",
-    "Tjek, om de ville have glæde af det, også hvis de ikke købte mere."
+    "Skriv de grupper ned, du føler dig som en del af.",
+    "Marker dem, der mest hviler på noget, du køber.",
+    "Spørg, hvad gruppen giver dig, og hvem du faktisk kender i den.",
+    "Brug mere tid dér, hvor folk også ville savne dig."
    ],
    "citat": "They define themselves largely by shopping."
   },
   {
    "k": "Taktik",
    "t": "Gør freden mere værd end konflikten",
-   "text": "Fire ting holder ifølge Harari landene fra at gå i krig. To af dem kan bruges direkte i et samarbejde: Det skal koste begge parter noget at bryde det, og begge skal tjene på, at det fortsætter.",
+   "text": "Fire ting holder ifølge Harari de fleste lande fra krig. To af dem kan bruges mellem mennesker: Konflikten skal koste begge parter noget, og begge skal have noget ud af freden.",
    "trin": [
-    "Skriv ned, hvad hver part taber, hvis samarbejdet stopper i morgen.",
-    "Find den part, der taber mindst, for der er risikoen størst.",
-    "Aftal noget, der giver den part en løbende gevinst.",
-    "Aftal på forhånd, hvordan I løser en uenighed."
+    "Skriv ned, hvad hver part taber, hvis forholdet bryder sammen.",
+    "Find den, der taber mindst, for dér er risikoen størst.",
+    "Skab noget, som begge løbende har glæde af.",
+    "Aftal, hvordan I løser en uenighed, mens I stadig er venner."
    ],
    "citat": "trade increases both the profits of peace and the costs of war"
   },
   {
    "k": "Taktik",
    "t": "Pas på de få, der kender dig",
-   "text": "Staten og markedet kan give os løn, forsikring og pleje. Harari skriver, at de indtil videre ikke kan dække vores behov for nærhed. Det bliver let glemt, når alt praktisk fungerer uden andre mennesker.",
+   "text": "Staten og markedet kan give os løn, forsikring og pleje. Harari skriver, at mange til gengæld føler sig fremmedgjorte og alene. Det er let at overse, når alt det praktiske fungerer.",
    "trin": [
     "Skriv ned, hvem du ville ringe til klokken tre om natten.",
-    "Vælg to af dem, og aftal noget fast hver måned.",
-    "Hjælp en nabo eller ven med noget praktisk uden at tage penge for det.",
-    "Bed selv om hjælp næste gang, i stedet for at købe dig til den."
+    "Vælg to af dem, og aftal noget fast.",
+    "Hjælp en nabo eller ven med noget praktisk uden at tage betaling.",
+    "Bed selv om hjælp næste gang i stedet for at klare det alene."
    ],
    "citat": "Within a mere two centuries we have become alienated individuals."
   }

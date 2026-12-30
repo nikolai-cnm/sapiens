@@ -62,60 +62,60 @@
   {
    "k": "Taktik",
    "t": "Skriv din begrundelse ned, før du kender resultatet",
-   "text": "Når en kampagne er lykkedes, lyder forklaringen altid oplagt. Den var bare ikke oplagt, da I valgte. Uden et notat fra dengang lærer du af en historie, du selv har digtet bagefter.",
+   "text": "Bagefter lyder forklaringen altid oplagt. For dem, der levede dengang, var udfaldet det modsatte af oplagt. Uden et notat fra dengang husker du en historie, du har lavet bagefter.",
    "trin": [
-    "Skriv, hvad du vælger, og hvilke to andre muligheder du siger nej til.",
-    "Notér, hvor sikker du er i procent, og hvad der ville få dig til at skifte mening.",
-    "Læs notatet, når resultatet er kommet, før I taler om årsagen.",
-    "Skriv, hvad der var dygtighed, og hvad du ikke kunne have vidst."
+    "Skriv, hvad du vælger, og hvilke andre muligheder du siger nej til.",
+    "Notér, hvor sikker du er, og hvad der ville ændre din mening.",
+    "Læs notatet, når du kender resultatet, før du forklarer årsagen.",
+    "Skil det, du kunne have vidst, fra det, ingen kunne vide."
    ],
    "citat": "what looks inevitable in hindsight was far from obvious at the time"
   },
   {
    "k": "Taktik",
    "t": "Tjek, om din forudsigelse ændrer det, den handler om",
-   "text": "En vejrudsigt flytter ikke skyerne, men en prisprognose flytter prisen. Når du bygger en plan på, hvad konkurrenter eller kunder gør, så husk, at de reagerer på dig.",
+   "text": "Vejret er ligeglad med vejrudsigten. Markeder og politik reagerer på det, der bliver sagt om dem. Når du forudsiger, hvad mennesker vil gøre, kan forudsigelsen i sig selv ændre det.",
    "trin": [
-    "Afgør, om det, du vil forudsige, kan opdage og reagere på din plan.",
-    "Hvis det kan, så skriv de to mest sandsynlige modtræk ned.",
-    "Lav planen, så den også holder, hvis et af dem kommer.",
-    "Kig på den igen, så snart andre har set, hvad du gør."
+    "Afgør, om det, du vil forudsige, kan reagere på dig.",
+    "Hvis det kan, så skriv de to mest sandsynlige reaktioner ned.",
+    "Lav en plan, der også holder, hvis en af dem kommer.",
+    "Vurder den igen, så snart andre kender din plan."
    ],
    "citat": "Level two chaos is chaos that reacts to predictions about it"
   },
   {
    "k": "Taktik",
    "t": "Stop op, før du svarer igen i et kapløb",
-   "text": "Pakistan og Indien opruster på skift og ender omtrent samme sted, bare fattigere. Det samme kan ske, når to virksomheder overbyder hinanden på annoncer eller rabatter.",
+   "text": "Pakistan og Indien opruster på skift og kan ende omtrent samme sted, bare fattigere. Hvert svar giver mening for sig, men samlet taber begge. Den slags mønstre kører videre, uden at nogen har ønsket dem.",
    "trin": [
-    "Skriv, hvad konkurrenten gjorde, og hvad I vil svare med.",
-    "Forestil dig, at de svarer igen med det samme. Hvor står I så?",
-    "Er stillingen uændret, så regn ud, hvad runden koster jer.",
-    "Brug pengene et sted, hvor de ikke bare kan kopiere jer."
+    "Skriv, hvad den anden gjorde, og hvad du vil svare med.",
+    "Forestil dig, at den anden svarer igen med det samme.",
+    "Regn ud, hvad runden koster jer begge, hvis stillingen er uændret.",
+    "Foreslå en aftale, eller brug kræfterne på noget andet."
    ],
    "citat": "At the end of the process, the balance of power may remain much as it was"
   },
   {
    "k": "Taktik",
    "t": "Skil det, der spreder sig, fra det, der gavner",
-   "text": "En idé kan brede sig, fordi den er god til at brede sig. Det siger ikke noget om, hvorvidt den hjælper dem, der tager den til sig. Det gælder også trends i din egen branche.",
+   "text": "En idé kan brede sig som en virus, også når den skader dem, der bærer den. At mange har taget den til sig, viser kun, at den er god til at sprede sig.",
    "trin": [
-    "Vælg en trend, som alle omkring dig følger.",
-    "Find ud af, hvorfor den spreder sig: Er den let at vise frem, eller giver den resultater?",
-    "Bed tre, der har brugt den i et halvt år, om deres tal.",
-    "Følg den kun, hvis tallene er gode for andre end dem, der sælger den."
+    "Vælg en idé eller vane, som mange omkring dig følger.",
+    "Find ud af, hvorfor den spreder sig.",
+    "Undersøg, hvordan det går dem, der har fulgt den længe.",
+    "Følg den kun, hvis den også gavner dem."
    ],
    "citat": "There is no basis for thinking that the most successful cultures in history are necessarily the best ones for Homo sapiens."
   },
   {
    "k": "Taktik",
-   "t": "Brug fortiden til at finde de veje, I ikke tog",
-   "text": "Harari læser historie for at se, at nutiden ikke er givet på forhånd. En virksomheds egen historie kan bruges på samme måde. Mange faste ordninger er bare det valg, nogen traf en travl tirsdag.",
+   "t": "Brug fortiden til at finde de veje, der ikke blev taget",
+   "text": "Harari læser historie for at se, at nutiden hverken er naturlig eller uundgåelig. Det, vi har nu, er ét udfald blandt mange. Når man opdager de andre, får man flere muligheder.",
    "trin": [
-    "Tag én fast ordning, fx jeres prismodel eller måden, I tager møder på.",
-    "Find den, der var med, da den blev indført, og spørg, hvad alternativerne var.",
-    "Undersøg, om grunden til at fravælge dem stadig gælder.",
-    "Prøv det bedste af de fravalgte alternativer på én kunde."
+    "Vælg en fast ordning i dit liv eller din gruppe.",
+    "Find ud af, hvilke alternativer der var, da den opstod.",
+    "Undersøg, om grunden til at vælge dem fra stadig gælder.",
+    "Prøv det bedste af dem i det små."
    ],
    "citat": "our present situation is neither natural nor inevitable"
   }

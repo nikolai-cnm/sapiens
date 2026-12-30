@@ -121,61 +121,61 @@
   },
   {
    "k": "Taktik",
-   "t": "Tegn dit marked med tomme pletter",
-   "text": "De gamle kort skjulte hullerne, så ingen fik lyst til at undersøge dem. De nye viste hullerne, og så tog folk af sted. En markedsanalyse, der ser færdig ud, stopper nysgerrigheden på samme måde.",
+   "t": "Tegn et kort med tomme pletter",
+   "text": "De gamle kort skjulte hullerne, så ingen fik lyst til at undersøge dem. De nye viste dem, og så tog folk af sted. Et billede, der ser færdigt ud, stopper nysgerrigheden.",
    "trin": [
-    "Tegn jeres marked op på ét ark med kundetyper, kanaler og konkurrenter.",
-    "Lad alle felter, hvor I kun gætter, stå synligt tomme.",
-    "Vælg det tomme felt, der ville ændre mest, hvis I kendte svaret.",
-    "Send én person ud for at tale med fem kunder i netop det felt."
+    "Tegn det område op, du vil forstå, på ét ark.",
+    "Lad alt det, du kun gætter på, stå synligt tomt.",
+    "Vælg det hul, der ville ændre mest, hvis du kendte svaret.",
+    "Tag ud og undersøg det selv."
    ],
    "citat": "The empty maps were a psychological and ideological breakthrough"
   },
   {
    "k": "Taktik",
    "t": "Skriv ned, hvad der skal til, før du skifter mening",
-   "text": "Columbus stod på et nyt kontinent og tolkede alt, så det passede med det gamle kort. Sådan går det også med en kampagne eller et produkt, man har investeret meget i.",
+   "text": "Columbus stod på et ukendt kontinent og tolkede alt, så det passede med det gamle kort. Vespucci turde sige, at det var noget nyt. Jo mere vi har satset på en idé, jo sværere er det at se det modsatte.",
    "trin": [
-    "Skriv før start, hvad I tror vil ske, og hvorfor.",
-    "Skriv også, hvilket resultat der ville vise, at I tager fejl.",
-    "Bed en, der ikke har lavet planen, om at læse tallene først.",
-    "Rammer resultatet det punkt, så tegn kortet om i stedet for at bortforklare det."
+    "Skriv ned, hvad du tror, og hvorfor.",
+    "Skriv, hvad du ville se, hvis du tog fejl.",
+    "Bed en, der ikke har del i ideen, om at kigge efter det.",
+    "Tegn kortet om, når det dukker op, i stedet for at bortforklare det."
    ],
    "citat": "He was convinced he knew the whole world, and even his momentous discovery failed to convince him otherwise."
   },
   {
    "k": "Taktik",
    "t": "Få flere svar ud af den samme rejse",
-   "text": "Royal Society betalte for én astronomisk måling og sendte otte ekstra forskere med. Udgiften var alligevel afholdt. Den samme tanke kan bruges, når du allerede skal ud til en kunde, på en messe eller på en optagedag.",
+   "text": "Royal Society skulle betale for en dyr rejse for at få én astronomisk måling. Så sendte de otte andre forskere med. Når den store indsats alligevel er gjort, koster lidt ekstra viden næsten intet.",
    "trin": [
-    "Find den næste aktivitet, der er dyr at komme i gang med.",
-    "Spørg tre kolleger, hvad de kunne få ud af at være med eller få spurgt om.",
-    "Vælg højst to ekstra formål, så hovedopgaven stadig bliver løst.",
-    "Aftal på forhånd, hvem der samler hvert svar op bagefter."
+    "Find noget, du skal i gang med, som er dyrt eller besværligt at starte.",
+    "Spørg andre, hvad de gerne ville have svar på.",
+    "Vælg få ekstra formål, så det vigtigste stadig bliver gjort.",
+    "Aftal, hvem der samler svarene op bagefter."
    ],
    "citat": "it hardly made sense to use it to make just a single astronomical observation"
   },
   {
    "k": "Taktik",
    "t": "Undersøg, hvad der skete hos naboen",
-   "text": "Inkaerne gik i samme fælde som aztekerne, fordi de aldrig hørte om den. I en branche sker det samme, når ingen følger med i, hvad der har ramt andre.",
+   "text": "Inkaerne gik i samme fælde som aztekerne, fordi de aldrig hørte om den. Pizarro kendte derimod historien om Cortés og kopierede ham. Den, der kender andres ulykker, kan nå at forberede sig.",
    "trin": [
-    "Vælg tre virksomheder, der ligner jeres, i andre lande eller brancher.",
-    "Find ud af, hvad der har ramt dem hårdest de seneste to år.",
-    "Spørg ved hver hændelse, hvordan den ville begynde hos jer.",
-    "Aftal ét tidligt tegn, I holder øje med, og hvem der gør det."
+    "Find tre andre, som har stået i en situation, der ligner din.",
+    "Find ud af, hvad der ramte dem hårdest.",
+    "Spørg, hvordan det samme ville begynde hos dig.",
+    "Vælg ét tidligt tegn, du holder øje med."
    ],
    "citat": "The Inca, in contrast, knew nothing about the fate of the Aztecs."
   },
   {
    "k": "Taktik",
    "t": "Kopiér det, der ligger under værktøjet",
-   "text": "Kina og Persien kunne have købt damplokomotiver. Det var vanerne, reglerne og tilliden omkring dem, der manglede. Når en konkurrents system eller metode ser ud til at virke, er det tit noget andet end selve værktøjet, der gør forskellen.",
+   "text": "Kina og Persien kunne have købt damplokomotiver. Det var værdierne, reglerne og samfundsformen omkring dem, der tog århundreder at opbygge. Når noget virker for andre, er redskabet kun den synlige del.",
    "trin": [
-    "Beskriv det værktøj eller den metode, I overvejer at overtage.",
-    "Spørg en, der bruger det godt, hvilke vaner og aftaler der følger med.",
-    "Skriv ned, hvilke af dem I mangler.",
-    "Indfør den vigtigste vane først, og køb værktøjet bagefter."
+    "Beskriv det, du gerne vil overtage fra andre.",
+    "Spørg dem, hvilke vaner og aftaler der får det til at virke.",
+    "Skriv ned, hvilke af dem du mangler.",
+    "Indfør den vigtigste vane først og værktøjet bagefter."
    ],
    "citat": "They lacked the values, myths, judicial apparatus and sociopolitical structures that took centuries to form and mature in the West"
   }

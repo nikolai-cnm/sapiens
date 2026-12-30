@@ -102,24 +102,24 @@
   {
    "k": "Taktik",
    "t": "Skriv ned, hvad du er afhængig af andre for",
-   "text": "Jægeren kunne klare sig selv i sin egen verden. Vi er dygtige på et smalt felt og må have blind tillid til resten. Det er effektivt, indtil en af de andre tager fejl eller forsvinder.",
+   "text": "Jægeren kunne næsten alt, hvad hun behøvede for at overleve. Vi er dygtige på et smalt felt og må stole blindt på andre i resten. Det går godt, indtil en af dem tager fejl eller forsvinder.",
    "trin": [
-    "Skriv de fem ting ned, din virksomhed ikke kan køre en uge uden.",
-    "Notér ved hver, hvem der forstår den, og om det er en person uden for huset.",
-    "Vælg de to, hvor det ville gøre mest ondt.",
-    "Lær nok om dem til at kunne stille kritiske spørgsmål og opdage en fejl."
+    "Skriv de fem ting ned, du ikke kan undvære i en uge.",
+    "Notér ved hver, hvem der forstår, hvordan den fungerer.",
+    "Vælg de to, hvor et svigt ville ramme hårdest.",
+    "Lær nok om dem til at stille kritiske spørgsmål og opdage en fejl."
    ],
    "citat": "for the vast majority of life’s necessities you rely blindly on the help of other experts"
   },
   {
    "k": "Taktik",
    "t": "Undgå at leve af ris alene",
-   "text": "Bonden med én afgrøde fik flere kalorier i gode år og hungersnød i dårlige. Jægeren havde mange små kilder og kom lettere igennem. En virksomhed med én stor kunde eller én annoncekanal er bonden.",
+   "text": "Bonden levede af én afgrøde og sultede, når den slog fejl. Jægeren havde mange små kilder og kunne som regel finde noget andet. Det, der er mest effektivt i gode år, kan være farligst i dårlige.",
    "trin": [
-    "Regn ud, hvor stor en del af omsætningen der kommer fra den største kunde og den største kanal.",
-    "Forestil dig, at den forsvinder på mandag, og skriv ned, hvor længe I kan klare jer.",
-    "Vælg to nye kilder, der ikke rammes af det samme problem.",
-    "Giv dem fast tid hver uge, også mens den store går godt."
+    "Find den ene kilde, du er mest afhængig af, fx til indtægt, viden eller støtte.",
+    "Forestil dig, at den forsvinder i morgen, og skriv ned, hvor længe du kan klare dig.",
+    "Vælg to andre kilder, der ikke rammes af det samme problem.",
+    "Brug tid på dem, mens den første stadig er god."
    ],
    "citat": "by not being dependent on any single kind of food, they were less liable to suffer when one particular food source failed"
   },
@@ -138,24 +138,24 @@
   {
    "k": "Taktik",
    "t": "Sig højt, hvor lidt du ved",
-   "text": "Harari foretrækker et ærligt »det ved vi ikke« frem for store teorier bygget på få knogler. I markedsføring bliver der bygget mange teorier om kunden på et par kommentarer og ét godt kampagneresultat.",
+   "text": "Forskere har bygget store teorier om jægernes liv på få knogler og redskaber. Harari foretrækker et ærligt »det ved vi ikke«. En teori bliver ikke stærkere af, at den bliver fortalt med stor sikkerhed.",
    "trin": [
-    "Tag jeres vigtigste antagelse om kunderne.",
-    "Skriv ned, præcis hvilke beviser den bygger på, og hvor mange kunder de kommer fra.",
-    "Skriv to andre forklaringer, der passer lige så godt med beviserne.",
-    "Find den billigste test, der kan skille dem ad, før I bruger flere penge."
+    "Tag en vigtig ting, du går ud fra er sand.",
+    "Skriv præcis, hvilke beviser den bygger på.",
+    "Find to andre forklaringer, som passer lige så godt med beviserne.",
+    "Undersøg det, der kan skille dem ad, før du handler på den første."
    ],
    "citat": "it is better to be frank and admit that we have only the haziest notions"
   },
   {
    "k": "Taktik",
    "t": "Døm først, når du kender presset",
-   "text": "Aché-folket virker grusomme, indtil man også hører om venligheden og om de bønder, der jagtede dem. Forklaringen gør ikke drabene i orden, men den ændrer forståelsen. Samme rækkefølge er god, når en kunde eller kollega opfører sig urimeligt.",
+   "text": "Aché-folket virker grusomme, indtil man også hører om gavmildheden og om de bønder, der jagtede dem. Forklaringen gør ikke drabene i orden, men den ændrer forståelsen.",
    "trin": [
-    "Skriv ned, hvad personen helt konkret gjorde, uden at tolke.",
-    "Spørg ham eller hende, hvad der presser lige nu.",
-    "Tal med en, der har kendt personen længere end dig.",
-    "Tag så stilling til opførslen, og sig klart, hvad du ikke accepterer."
+    "Skriv ned, hvad personen eller gruppen helt konkret gjorde, uden at tolke.",
+    "Find ud af, hvilket pres de var under.",
+    "Tal med en, der har kendt dem længere end dig.",
+    "Tag så stilling, og sig klart, hvad du stadig ikke kan acceptere."
    ],
    "citat": "We should beware of demonising or idealising it on the basis of a superficial acquaintance."
   }

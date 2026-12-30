@@ -82,61 +82,61 @@
   },
   {
    "k": "Taktik",
-   "t": "Få det ud af hovedet, før I vokser",
-   "text": "Samfundene kunne ikke vokse, så længe tallene skulle være i nogens hoved. Mange små firmaer rammer den samme grænse, når alt ligger hos ejeren.",
+   "t": "Få det ud af hovedet",
+   "text": "Hjernen har begrænset plads, dør med sin ejer og er dårlig til tal. Samfundene kunne først vokse, da oplysningerne kunne ligge et andet sted end i nogens hoved.",
    "trin": [
-    "Skriv en uge igennem ned, hver gang nogen må spørge dig om noget, kun du ved.",
-    "Vælg de fem spørgsmål, der kommer oftest.",
-    "Skriv svarene ét fast sted, som alle kan finde.",
-    "Henvis til stedet, næste gang nogen spørger, og ret svaret, hvis det ikke var nok."
+    "Læg i en uge mærke til, hvad kun du ved eller husker.",
+    "Vælg de fem ting, der ville være værst at glemme.",
+    "Skriv dem ned ét fast sted.",
+    "Fortæl dem, der har brug for det, hvor stedet er."
    ],
    "citat": "Any information stored in a brain will be erased in less than a century."
   },
   {
    "k": "Taktik",
    "t": "Test, om en fremmed kan finde det igen",
-   "text": "Mange kulturer kunne skrive, men kun få kunne finde det skrevne igen. En delt mappe med tusind filer er det rum, Jakob og Esau stod i.",
+   "text": "Mange kulturer kunne skrive, men kun få kunne finde det skrevne igen. Jakob og Esau stod i et rum med tusindvis af lertavler og manglede én. Et arkiv er kun noget værd, hvis man kan slå op i det.",
    "trin": [
-    "Vælg tre vigtige dokumenter, fx en kontrakt, et tilbud og et login.",
-    "Bed en kollega finde dem uden hjælp, og tag tid.",
-    "Aftal navn, dato og fast plads for den type, der tog længst.",
-    "Marker den nyeste version, og flyt de gamle væk."
+    "Vælg tre vigtige ting, du har gemt.",
+    "Bed en anden finde dem uden hjælp.",
+    "Lav en fast plads og et fast navn til det, der tog længst tid.",
+    "Marker den nyeste udgave, og flyt de gamle væk."
    ],
    "citat": "just imprinting a document in clay is not enough to guarantee efficient, accurate and convenient data processing"
   },
   {
    "k": "Taktik",
-   "t": "Lær selv at læse jeres knuder",
-   "text": "Spanierne brugte et system, som kun andre forstod, og de vidste, at de kunne blive snydt. Det samme gælder, når kun bureauet eller bogholderen kan læse tallene.",
+   "t": "Lær at læse knuderne selv",
+   "text": "Spanierne brugte inkaernes snore, men kunne ikke læse dem. De vidste, at de eksperter, der kunne, let kunne snyde dem. Den, der ikke forstår sit eget regnskab, må tage andres ord for det.",
    "trin": [
-    "Skriv de systemer ned, hvor kun én udenforstående forstår, hvad der står.",
-    "Få vedkommende til at vise dig, hvor de tre vigtigste tal kommer fra.",
-    "Træk selv tallene næste måned, og sammenlign.",
-    "Sørg for, at firmaet selv ejer adgangen og data."
+    "Skriv de områder ned, hvor kun en anden forstår oplysningerne.",
+    "Bed vedkommende vise dig, hvor de vigtigste kommer fra.",
+    "Prøv selv at nå frem til det samme svar.",
+    "Sørg for, at du altid har adgang til kilden."
    ],
    "citat": "the native quipu experts could easily mislead and cheat their overlords"
   },
   {
    "k": "Taktik",
-   "t": "Oversæt din idé til tal, før du beder om penge",
-   "text": "Stater og virksomheder træffer beslutninger i tallenes sprog. En god idé uden tal er på det forkerte sprog, når den når frem til den, der skal sige ja.",
+   "t": "Oversæt din idé til modtagerens sprog",
+   "text": "Tal er blevet det sprog, stater og organisationer træffer beslutninger i. Selv fattigdom og lykke bliver lavet om til tal. En god idé kan derfor blive overhørt, fordi den bliver fortalt på et andet sprog.",
    "trin": [
-    "Skriv ideen i én sætning uden tal.",
-    "Find det ene tal, modtageren selv bliver målt på.",
-    "Regn forsigtigt ud, hvor meget ideen flytter det, og vis regnestykket.",
-    "Fortæl også, hvad tallet ikke fanger."
+    "Skriv ideen i én sætning.",
+    "Find ud af, hvad modtageren plejer at lægge vægt på, og om det er tal.",
+    "Regn forsigtigt på det, og vis, hvordan du er nået frem til svaret.",
+    "Fortæl også, hvad tallet ikke kan vise."
    ],
    "citat": "A person who wishes to influence the decisions of governments, organisations and companies must therefore learn to speak in numbers."
   },
   {
    "k": "Taktik",
    "t": "Giv de frie tanker et sted uden skuffer",
-   "text": "Arkivet kræver, at alt ligger i én skuffe. De gode forbindelser opstår, når boliglånet minder om drager. Begge måder at tænke på er nyttige, men de forstyrrer hinanden.",
+   "text": "Arkivet kræver, at alt ligger i én skuffe. I hovedet kan et boliglån føre til drager og opera. Harari mener, at skriften har fået os til at tænke mere i skuffer, så den frie tanke må have sin egen plads.",
    "trin": [
-    "Sæt en time af om ugen uden skabelon og dagsorden.",
-    "Begynd med ét kundeproblem, og skriv alt ned, det minder dig om.",
+    "Sæt en time af uden skabelon og plan.",
+    "Begynd med ét spørgsmål, og skriv alt ned, det minder dig om.",
     "Vent til dagen efter med at sortere.",
-    "Læg den bedste forbindelse ind i jeres system som en konkret opgave."
+    "Vælg den bedste forbindelse, og gør noget ved den."
    ],
    "citat": "In the brain, all data is freely associated."
   }
