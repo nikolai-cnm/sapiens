@@ -1,0 +1,168 @@
+{
+ "nr": 17,
+ "t": "Vi løb aldrig tør for energi, vi løb tør for folk, der ville købe",
+ "orig": "The Wheels of Industry",
+ "essence": "Hver gang energi eller råstoffer truede med at slippe op, fandt forskningen nye. Til gengæld blev produktionen så stor, at nogen måtte lære os at købe det hele.",
+ "forklaring": [
+  "Økonomisk vækst kræver mere end tillid til fremtiden og kapitalister, der geninvesterer. Den kræver også energi og råstoffer, og dem burde der være en grænse for. Harari påpeger, at det indtil nu kun har været sandt i teorien. Vi bruger langt mere end for 300 år siden, og alligevel har vi mere at tage af. Når en mangel truede væksten, gik der penge til forskning. Forskerne fandt så både bedre måder at bruge det gamle på og helt nye materialer.",
+  "Før industrien var mennesker og dyr de eneste maskiner, der kunne lave én slags energi om til en anden. Kroppen forbrænder mad og laver den om til bevægelse. Maden kom fra planter, og planterne fik deres energi fra solen. Næsten alt, hvad mennesker foretog sig, kørte altså på solskin. Derfor fulgte livet årstiderne. Når kornet var modent, blev lagrene fyldt, skatteopkræverne rykkede ud, og kongerne planlagde næste krig.",
+  "Gennembruddet kom, da briterne lærte at lave varme om til bevægelse. Dampmaskinen begyndte som pumpe i kulminerne omkring år 1700. Siden drev den væve og tog. Det vigtigste var ifølge Harari, at en mental spærring forsvandt. Hvis man kunne brænde kul for at drive en væv, kunne man måske bruge samme metode til alt muligt andet. Siden har mennesker ledt efter maskiner, der kan omdanne enhver form for energi til det, de har brug for. Forbrændingsmotoren og elektriciteten fulgte efter.",
+  "Harari kalder derfor den industrielle revolution for en revolution i at omdanne energi (energy conversion). Verden mangler ikke energi. Vi mangler viden om, hvordan vi får fat i den. Billig energi løste også det andet problem, for den gjorde det muligt at hente råstoffer på steder, der før var for svære at nå. Samtidig opfandt kemikerne nye materialer som plastik og lærte at udvinde aluminium billigt.",
+  "Vi tænker på fabriksskorstene, når vi hører om den industrielle revolution. Harari mener, at den først og fremmest var landbrugsrevolution nummer to (the Second Agricultural Revolution). Traktorer, kunstgødning og medicin fik udbyttet til at stige voldsomt. Færre bønder kunne nu brødføde langt flere, og resten kunne arbejde på fabrikker og kontorer.",
+  "Husdyrene betalte prisen. De blev behandlet som maskiner, der skal levere kød, mælk og æg. De får foder og medicin nok til at overleve, men de har stadig de følelser og drifter, som deres vilde forfædre havde brug for. En kalv vil være hos sin mor og lege med andre kalve, også når den kan overleve uden. Harari sammenligner med den atlantiske slavehandel på ét punkt: Drivkraften var ligegyldighed og ikke had.",
+  "For første gang i historien blev der lavet flere varer, end folk efterspurgte. Så opstod et nyt spørgsmål: Hvem skal købe det hele? Svaret blev en ny moral, forbrugerismen (consumerism). Før var det en dyd at spare og lappe bukserne. Nu er det godt at forkæle sig selv, og sparsommelighed bliver behandlet som en sygdom.",
+  "Det passer sammen med kapitalismens krav om at geninvestere, fordi rollerne er delt. De riges vigtigste bud er »Invester!«, og alle andres er »Køb!«. I middelalderen var det omvendt: Adelen ødslede, og bønderne vendte hver mønt. Harari kalder det med et glimt i øjet den første religion, hvis tilhængere faktisk gør, som de får besked på. Vi er lovet paradis til gengæld. Hvor vi ved det fra? Vi har set det i fjernsynet."
+ ],
+ "items": [
+  {
+   "k": "Historie",
+   "t": "Grydelåget, som ingen tænkte over",
+   "text": "I årtusinder stod mennesker hver dag foran en af historiens vigtigste opfindelser uden at opdage den. Når vandet kogte, hoppede låget på gryden. Varme blev til bevægelse lige for øjnene af den, der lavede mad. Men et hoppende låg var bare irriterende, især hvis vandet kogte over. Vind kunne drive et skib, og en flod kunne drive en mølle, men ingen brugte ild til at flytte noget. Løsningen på problemet stod på komfuret hele tiden."
+  },
+  {
+   "k": "Historie",
+   "t": "Krudtet, der i århundreder kun blev til brandbomber",
+   "text": "Kineserne opfandt krudtet i 800-tallet. Ideen om at skyde med det lå så fjernt, at det i flere hundrede år mest blev brugt til brandbomber. Måske kom skydevåbnet til verden, fordi en bombemager stødte krudt i en morter og så støderen flyve ud. Der gik omkring 600 år, fra krudtet blev opfundet, til der fandtes effektivt artilleri. Selv da tænkte ingen videre over, at varme kan skabe bevægelse. Der gik 300 år mere, før den næste maskine brugte princippet."
+  },
+  {
+   "k": "Historie",
+   "t": "Dampmaskinen kommer op af minen",
+   "text": "Storbritannien manglede brænde og begyndte at fyre med kul. Mange miner blev oversvømmet, så minearbejderne ikke kunne nå de dybe lag. Omkring år 1700 begyndte dampmaskiner at pumpe vandet op. De første var elendige og slugte bunker af kul for at flytte ganske lidt vand. Det var ligegyldigt, for kullet lå lige ved siden af. I årtierne efter blev maskinen forbedret og koblet til væve. Så kunne briterne lave billigt stof i store mængder, og landet blev hele verdens værksted."
+  },
+  {
+   "k": "Historie",
+   "t": "Fra kulvogn til jernbane på fem år",
+   "text": "I 1825 satte en britisk ingeniør en dampmaskine foran en række vogne fyldt med kul. Den trak dem omkring 20 kilometer på skinner fra minen til den nærmeste havn, og dermed var det første damplokomotiv en realitet. Kunne damp flytte kul, kunne den også flytte andre varer og mennesker. Den 15. september 1830 åbnede den første kommercielle jernbane mellem Liverpool og Manchester. Tyve år senere havde Storbritannien ifølge bogen titusindvis af kilometer jernbane."
+  },
+  {
+   "k": "Historie",
+   "t": "Aluminium: fra kejserens bestik til madpakken",
+   "text": "Kemikere opdagede aluminium i 1820'erne, men det var svært og dyrt at udvinde. I årtier kostede metallet langt mere end guld. I 1860'erne lod den franske kejser Napoleon III dække op med aluminiumsbestik til sine fineste gæster. De mindre vigtige måtte spise med guld. Mod slutningen af århundredet fandt kemikerne en billig metode, og bogen sætter verdens produktion til 30 millioner ton om året. I dag pakker franskmændene deres sandwich ind i aluminiumsfolie og smider folien ud bagefter."
+  },
+  {
+   "k": "Historie",
+   "t": "Fritz Haber laver sprængstof af luft",
+   "text": "Under Første Verdenskrig var Tyskland afskåret fra omverdenen og manglede salpeter til krudt og sprængstof. De store forekomster lå i Chile og Indien. Ammoniak kunne bruges i stedet, men det var også dyrt. Heldigvis for tyskerne havde den jødiske kemiker Fritz Haber i 1908 fundet en metode til at lave ammoniak af luft. Nogle forskere mener, at Tyskland uden den opdagelse havde måttet overgive sig længe før november 1918. Haber stod også i spidsen for at bruge giftgas i krigen. Han fik Nobelprisen i 1918, og Harari tilføjer tørt, at det var for kemi og ikke for fred."
+  },
+  {
+   "k": "Historie",
+   "t": "Harlows aber vælger moren af stof",
+   "text": "I 1950'erne tog psykologen Harry Harlow abeunger fra deres mødre få timer efter fødslen. I hvert bur satte han to dukker. Den ene var af metaltråd og havde en sutteflaske med mælk. Den anden var af træ beklædt med stof og gav ingen mad. Ungerne klamrede sig til stofmoren, selv mens de rakte over og drak hos den anden. Harlow gættede på, at de frøs, og satte en varm pære i metalmoren. De fleste valgte stadig stoffet. Aberne fik mad nok, men de blev angste og aggressive voksne, der aldrig faldt til blandt andre aber."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Bilen, der burde have tømt lagrene",
+   "text": "På 300 år har mennesker bygget milliarder af køretøjer, fra trillebøre til rumfærger. Man skulle tro, at materialerne var brugt op. I år 1700 byggede tømrere og smede vogne af træ og jern med håndkraft. I dag har industrien også plastik, gummi, aluminium og titan at vælge imellem, og dem kendte vores forfædre slet ikke. Fabrikkerne får deres strøm fra blandt andet olie og atomkraft. Der er altså blevet mere at bygge af, selv om vi har brugt løs af det."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Halvfems minutters sol dækker et års forbrug",
+   "text": "Jorden får ifølge bogen 3.766.800 exajoule fra solen hvert år. Alle verdens planter fanger tilsammen omkring 3.000 af dem gennem fotosyntesen. Alt, hvad mennesker og industri bruger på et år, er cirka 500 exajoule, og så meget leverer solen på halvanden time. Dertil kommer atomenergi og tidevandets kræfter. Før industrien levede vi af den lille del, planterne fangede. Harari siger, at vi i virkeligheden bor ved et hav af energi og bare mangler bedre pumper."
+  },
+  {
+   "k": "Eksempel",
+   "t": "600 år til kanonen, 40 år til atombomben",
+   "text": "Der gik 600 år, fra kinesiske alkymister opdagede krudtet, til tyrkiske kanoner skød Konstantinopels mure i stykker. Der gik kun 40 år, fra Einstein slog fast, at al masse kan blive til energi, til atombomberne faldt over Hiroshima og Nagasaki. Forskellen er, at folk nu ledte efter anvendelsen. Så snart fysikerne forstod, hvor meget energi der gemmer sig i atomer, begyndte de at tænke på elværker, ubåde og bomber."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Olien, som ingen ville slås om",
+   "text": "Mennesker har kendt olie i årtusinder. De brugte den til at tætne tage og smøre hjulaksler. For lidt over hundrede år siden kunne ingen forestille sig, at den duede til meget andet. En krig om olie ville have lydt latterligt. Man sloges om jord, guld, peber og slaver. Så kom forbrændingsmotoren, og på godt en generation ændrede den al transport og gjorde olie til politisk magt. Det samme skete med elektriciteten, som for 200 år siden mest blev brugt til forsøg og billige tryllenumre."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Håndcremen fra den lokale butik",
+   "text": "For 2.000 år siden smurte folk ved Middelhavet olivenolie på tørre hænder. Harari købte en helt almindelig håndcreme i en lokal butik og skrev ingredienserne af i bogen. Der er over tyve af dem, blandt andet stearinsyre, propylenglykol og cetylalkohol. Næsten alle er opfundet eller opdaget inden for de seneste to hundrede år. Et billigt rør creme viser altså, hvor mange nye råstoffer kemien har givet os."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Hønen, soen og malkekoen",
+   "text": "En høne har stærk trang til at udforske, hakke i jorden og bygge rede. I ægindustrien sidder der ofte fire i samme bur, og hver har et gulv på cirka 25 gange 22 centimeter. Søer hører til de klogeste pattedyr. I fire uger efter fødslen står de i bokse, hvor de ikke kan vende sig. Mange malkekøer lever næsten hele livet på et lille areal i deres eget skidt. Foder får de nok af. Harari mener, at behandlingen sandsynligvis giver dem både stress og frustration ud over det fysiske ubehag."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Hanekyllingerne på samlebåndet",
+   "text": "I store rugerier kører nyklækkede kyllinger forbi på et bånd. Hanerne og de hunner, der har en fejl, bliver sorteret fra. De bliver gasset, hakket i en maskine eller smidt i en affaldsbeholder, hvor de bliver mast. Det sker for hundredvis af millioner kyllinger om året. Ifølge Harari ligger der ingen ond vilje bag. De fleste, der laver eller spiser æg, tænker bare sjældent over det. Samtidig har forskningen vist, at pattedyr og fugle både kan føle smerte og lide følelsesmæssigt."
+  },
+  {
+   "k": "Eksempel",
+   "t": "To procent brødføder resten",
+   "text": "Før landbruget blev industrialiseret, gik det meste af maden til bønderne selv og deres dyr. Der var kun lidt til overs til håndværkere, lærere, præster og embedsmænd. Derfor var over 90 procent af befolkningen bønder i næsten alle samfund. I USA lever nu kun to procent af landbrug, og de producerer nok til hele landet og til eksport. Uden den ændring havde fabrikkerne og kontorerne manglet folk, og den industrielle revolution i byerne var aldrig blevet til noget."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Morgenmadspakken, der giver dig lov",
+   "text": "Harari læser bagsiden af en pakke morgenmad fra det israelske firma Telma. Den fortæller, at man nogle gange bare må have noget godt lige nu, og lover forkælelse uden dårlig samvittighed. På samme pakke reklamerer et andet produkt, Health Treats, for smag, nydelse og sundhed på én gang. Tidligere tiders mennesker ville ifølge Harari være blevet frastødt og have kaldt teksten egoistisk og umoralsk. Vi lægger knap mærke til den."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Mindedagen, der blev til udsalg",
+   "text": "Memorial Day i USA var oprindelig en alvorlig dag, hvor man mindedes faldne soldater. Nu holder butikkerne særlige udsalg, og de fleste markerer dagen med at gå på indkøb. Harari foreslår ironisk, at de måske vil bevise, at frihedens forsvarere ikke døde forgæves. Julen har også udviklet sig til en shoppingfest. Ting er blevet en fast del af forholdet mellem ægtefæller, familie og venner, og shopping er for mange blevet en yndet fritidsinteresse."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Overvægt giver omsætning to gange",
+   "text": "I gamle landbrugssamfund frygtede folk at sulte. I den rige verden er overvægt nu et af de store sundhedsproblemer, og det rammer de fattige hårdest. Harari skriver, at amerikanerne hvert år bruger flere penge på slankekure, end det ville koste at give mad til alle sultne i resten af verden. For forbrugerismen (consumerism) er det en dobbelt sejr. Folk køber først for meget mad og bagefter produkter til at tabe sig med. Hvis de bare spiste mindre, ville økonomien skrumpe."
+  },
+  {
+   "k": "Taktik",
+   "t": "Spørg, om du mangler ressourcen eller kun metoden",
+   "text": "Energien var der hele tiden. Det, der manglede, var viden om at bruge den. Den samme fejl er let at begå, når du siger, at I mangler budget, folk eller tid.",
+   "trin": [
+    "Skriv ned, hvad I mangler, og hvad I skal bruge det til.",
+    "Find tre andre måder at nå det samme resultat på, uden den ressource.",
+    "Spørg en fra en anden branche, hvordan de løser det.",
+    "Prøv den bedste idé i lille skala, før du beder om flere penge."
+   ],
+   "citat": "the only limit is set by our ignorance"
+  },
+  {
+   "k": "Taktik",
+   "t": "Led efter det hoppende grydelåg",
+   "text": "Alle så låget hoppe, og alle syntes, det var irriterende. Ingen spurgte, hvad kraften kunne bruges til. I en virksomhed gemmer de gode ideer sig tit i det, I er holdt op med at undre jer over.",
+   "trin": [
+    "Skriv en uge igennem alle de små irritationer ned, som kunder og kolleger nævner.",
+    "Marker dem, der kommer igen og igen.",
+    "Spørg ved hver: Hvad er det for en kraft eller et behov, der viser sig her?",
+    "Vælg én, og byg et lille forsøg, der bruger den til noget."
+   ],
+   "citat": "people stood face to face with the most important invention in the history of energy production"
+  },
+  {
+   "k": "Taktik",
+   "t": "Flyt en løsning ud af det sted, hvor den opstod",
+   "text": "Dampmaskinen var en dårlig pumpe, som kun kunne betale sig lige ved siden af billigt kul. Den ændrede verden, da nogen koblede den til væve og vogne. En metode, der virker ét sted hos dig, kan være mere værd et andet sted.",
+   "trin": [
+    "Vælg noget, der virker godt i én opgave eller hos én kunde.",
+    "Beskriv i én sætning, hvad det grundlæggende gør.",
+    "List fem andre steder, hvor det samme behov findes.",
+    "Test det ét af stederne, også selv om første udgave er klodset."
+   ],
+   "citat": "If you could burn coal in order to move textile looms, why not use the same method to move other things"
+  },
+  {
+   "k": "Taktik",
+   "t": "Dæk også det behov, som ikke står i regnearket",
+   "text": "Harlows aber fik al den mad, de skulle have, og trivedes alligevel dårligt. Et behov forsvinder ikke, fordi det praktiske er på plads. Det gælder også kunder og medarbejdere, der får det, de har aftalt, og alligevel er utilfredse.",
+   "trin": [
+    "Skriv ned, hvad kunden eller medarbejderen får ifølge aftalen.",
+    "Spørg dem, hvornår de sidst følte sig trygge ved samarbejdet, og hvornår de ikke gjorde.",
+    "Find det, de savner, som ikke står i aftalen, fx kontakt eller anerkendelse.",
+    "Læg én fast handling ind, der dækker det."
+   ],
+   "citat": "psychological needs and desires that go beyond their material requirements"
+  },
+  {
+   "k": "Taktik",
+   "t": "Tjek, om du løser et behov eller opfinder et",
+   "text": "Når der bliver lavet mere, end folk efterspørger, må nogen skabe lysten til at købe. Harari beskriver, hvordan producenter laver unødvendige nye modeller af ting, der fungerer fint. Den, der arbejder med markedsføring, bør vide, hvilken side af grænsen en kampagne ligger på.",
+   "trin": [
+    "Beskriv kundens problem, som det var, før de hørte om produktet.",
+    "Spørg, hvad der sker for kunden, hvis de lader være med at købe.",
+    "Stryg de påstande, der kun virker, fordi de giver dårlig samvittighed eller frygt for at være bagud.",
+    "Byg budskabet på det problem, der stadig er tilbage."
+   ],
+   "citat": "We buy countless products that we don’t really need, and that until yesterday we didn’t know existed."
+  }
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "nr": 10,
+ "t": "Penge virker, fordi vi tror, at de andre tror på dem",
+ "orig": "The Scent of Money",
+ "essence": "Penge har ingen værdi i sig selv. De er det mest udbredte system af gensidig tillid, mennesker har opfundet, og de får folk til at samarbejde, som ellers hverken kender eller kan lide hinanden.",
+ "forklaring": [
+  "Jægere og samlere havde ikke brug for penge. En flok klarede næsten alt selv, og medlemmerne hjalp hinanden og forventede at få hjælp igen. Sjældne ting som skaller og obsidian kunne man bytte sig til. Sådan fortsatte det længe i de første landsbyer. Der var måske én, der var god til at lave sko, men der var ikke arbejde nok til en skomager på fuld tid.",
+  "Byer og riger ændrede det. Nu kunne folk leve af at være skomager, læge, præst eller advokat, og en landsby kunne nøjes med at lave god vin. Specialisering gav bedre varer, men skabte også et problem. Tjenester og gentjenester virker kun mellem folk, der kender hinanden. Byttehandel (barter) virker kun, når der er få varer. Med 100 forskellige varer skal man holde styr på 4.950 bytteforhold, og man skal finde en, der har det, man vil have, og som samtidig vil have det, man selv kommer med.",
+  "Løsningen var penge, og den blev fundet mange gange og mange steder. Den krævede ingen ny teknik, kun en ny forestilling. Penge er alt det, folk er villige til at bruge som mål for andre tings værdi, når de handler. Mønter og sedler er kun én udgave. Kaurisnegle blev brugt i omkring 4.000 år i Afrika, Asien og Oceanien. I dag findes over 90 procent af alle penge kun som tal på computere.",
+  "Penge kan tre ting. De kan veksle næsten alt til næsten alt andet, de kan gemme værdi, og de kan flytte den. Et hus kan ikke tages med på rejse, og korn bliver spist af rotter. En sæk kaurisnegle kan bæres hen, hvor man vil. Derfor kunne store markeder og handelsnetværk vokse frem.",
+  "Grundstoffet i alle penge er tillid. Jeg tager imod en dollar, fordi min nabo gør det, og han gør det, fordi jeg gør det. Staten hjælper til ved at kræve skat i den samme valuta. De første penge måtte have værdi i sig selv, som byg, man kunne spise. Det store gennembrud kom, da folk begyndte at stole på noget, der var ubrugeligt, men let at gemme og flytte. Først kom sølv efter vægt og siden mønter med kongens stempel som garanti.",
+  "Troen på guld og sølv bredte sig over kulturgrænser. Når to områder handler, vil købmænd købe guldet, hvor det er billigt, og sælge det, hvor det er dyrt. Så stiger prisen det ene sted og falder det andet, til de ligner hinanden. Religion beder os om at tro på noget. Penge beder os kun om at tro, at andre tror på noget. Derfor kan fjender bruge den samme mønt.",
+  "Harari kalder penge højdepunktet af menneskelig tolerance, men de har en pris. Familier og fællesskaber bygger på ting, der ikke er til salg, fx ære, loyalitet og kærlighed. Penge siver ind alligevel, som vand gennem en dæmning. Og tilliden gælder mønten og ikke mennesket, der holder den. Mennesker river derfor dæmninger ned med den ene hånd og bygger nye med den anden. Harari advarer mod at tro, at markedet altid vinder. Krigere, religiøse ildsjæle og bekymrede borgere har slået købmændene mange gange."
+ ],
+ "items": [
+  {
+   "k": "Historie",
+   "t": "Cortés og sygdommen i hjertet",
+   "text": "I 1519 gik Hernán Cortés og hans mænd ind i Mexico. Aztekerne undrede sig over, at de fremmede hele tiden talte om guld. De brugte det selv til smykker og statuer, men betalte som regel med kakaobønner eller stof. Guld kan hverken spises, drikkes eller væves, og det er for blødt til våben. Da de spurgte Cortés, hvorfor det var så vigtigt, svarede han, at han og hans folk led af en sygdom i hjertet, som kun guld kunne kurere. Harari kalder det en ægte epidemi i den verden, spanierne kom fra."
+  },
+  {
+   "k": "Historie",
+   "t": "Kristne biskopper slår mønter med Allahs navn",
+   "text": "Tre hundrede år før erobringen af Mexico førte kristne en blodig religionskrig mod de muslimske riger i Spanien og Nordafrika. Når de vandt, ødelagde de moskeer og slog mønter med kors. Men de lavede også en firkantet mønt, millares, hvor der på arabisk stod, at der kun er én gud, Allah, og at Muhammed er hans sendebud. Selv katolske biskopper udstedte dem, fordi mønten var populær. Muslimske herskere, der kaldte til hellig krig, tog til gengæld gerne imod skat i mønter med Jesus og Jomfru Maria."
+  },
+  {
+   "k": "Historie",
+   "t": "Løn i byg hos sumererne",
+   "text": "Historiens første kendte penge var byg. De dukkede op hos sumererne omkring 3000 f.Kr., samtidig med skriften. Målet var en sila, omkring en liter, og man masseproducerede skåle, der rummede præcis så meget. En mandlig arbejder fik 60 sila om måneden, en kvindelig 30. En formand kunne tjene mellem 1.200 og 5.000. Så meget kunne ingen spise, men resten kunne bruges til at købe olie, geder eller slaver. Byg var let at stole på, fordi man kunne spise det. Det var til gengæld besværligt at gemme og flytte."
+  },
+  {
+   "k": "Historie",
+   "t": "Sølvet, som ingen kunne bruge til noget",
+   "text": "Midt i det tredje årtusinde f.Kr. begyndte folk i Mesopotamien at betale med en sekel sølv (shekel). Det var ikke en mønt, men en vægt på 8,33 gram. Når Hammurabis lov kræver 20 sekel for en dræbt slavekvinde, betyder det altså 166 gram sølv. I Det Gamle Testamente bliver Josef solgt af sine brødre for det samme beløb. Sølv kan ikke spises og er for blødt til redskaber. Værdien lå alene i kulturen, og netop derfor var det et gennembrud i pengenes historie."
+  },
+  {
+   "k": "Historie",
+   "t": "Kongens navn på metallet",
+   "text": "Omkring 640 f.Kr. slog kong Alyattes af Lydien historiens første mønter i det vestlige Tyrkiet. Før måtte en skomager veje sølvet ved hver handel, og han kunne ikke vide, om der var bly indeni. Stemplet på mønten fortalte, hvor meget ædelmetal den indeholdt, og hvem der garanterede for det. Falskmøntneri blev derfor set som et angreb på kongens magt og straffet med tortur og død. Så længe folk stolede på kongen, stolede de på hans mønter. Næsten alle nutidens mønter nedstammer fra dem."
+  },
+  {
+   "k": "Historie",
+   "t": "Den romerske denar på markedet i Indien",
+   "text": "I det første århundrede e.Kr. kunne man betale med romerske mønter i Indien, selv om den nærmeste legion stod tusinder af kilometer væk. Tilliden var så stor, at lokale fyrster efterlignede denaren, da de lavede deres egne mønter. De tog endda portrættet af den romerske kejser med. Navnet levede også videre. De muslimske kaliffer gjorde det til dinar, og flere lande bruger stadig ordet om deres valuta. Et mærke kan altså være betroet langt uden for det område, hvor ejeren har magt."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Æbler for et par støvler",
+   "text": "Du dyrker egnens bedste æbler og har brug for nye sko. Skomageren er i tvivl. Sidst fik han tre sække æbler, eller var det fire? Men de var sure, og skoene var små. Læder er også blevet dyrere, fordi dyrene har været syge. Med 1.000 varer på markedet er der 499.500 bytteforhold at huske. Og måske kan skomageren slet ikke lide æbler, men vil hellere skilles. Så skal du finde en advokat, der er sulten, og han trænger måske mest til en klipning."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Sovjetunionen prøvede at undvære markedet",
+   "text": "Nogle samfund har prøvet at løse problemet ved at samle alle varer ét sted og dele dem ud. Det største forsøg var Sovjetunionen, og det slog grueligt fejl. Idealet var, at alle skulle yde efter evne og få efter behov. I praksis ydede folk så lidt, de kunne slippe af sted med, og tog så meget, de kunne få fat i. Mere moderate forsøg gik bedre, blandt andet i inkariget. De fleste samfund valgte dog penge."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Cigaretter som valuta i Auschwitz",
+   "text": "Cigaretter er ofte blevet brugt som penge i fængsler og fangelejre. Også fanger, der ikke røg, tog imod dem og regnede priser ud i dem. En overlevende fra Auschwitz har fortalt, at ingen stillede spørgsmål ved cigarettens værdi. Et brød kostede tolv, 300 gram margarine kostede tredive, og en liter alkohol kostede 400. Det var priserne i det, han kaldte normale tider, når der ankom fanger til gaskamrene i jævn strøm. Selv under de mest umenneskelige forhold opstod der en valuta, fordi alle regnede med, at de andre ville tage imod den."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Halvfems procent af pengene er tal på en skærm",
+   "text": "Bogen sætter alle penge i verden i 2006 til omkring 60 billioner dollar. Mønter og sedler udgjorde under 6 billioner. Resten, mere end 90 procent, fandtes kun på servere. De fleste handler sker ved, at data flytter sig fra én fil til en anden. Kun en forbryder køber hus med en kuffert fuld af sedler, bemærker Harari. Det fungerer, så længe folk vil give varer og arbejde for tallene. De er lettere og nemmere at holde styr på end mønter."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Fra muskler til hjerne og fra jord til loyalitet",
+   "text": "Penge kan gøre næsten alt om til noget andet. En hjemvendt soldat bruger sin støtte fra militæret på en uddannelse og veksler muskler til viden. En baron sælger jord for at betale sine mænd og får loyalitet. En læge bruger sit honorar på en advokat eller på at bestikke en dommer. I 1400-tallet kunne prostituerede købe syndsforladelse af kirken for de penge, de tjente. Harari kalder det universel ombyttelighed (universal convertibility). Det er både pengenes styrke og det foruroligende ved dem."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Rismarken, der kunne bæres i en sæk",
+   "text": "Forestil dig en velhavende bonde i et land uden penge, som vil flytte til en fjern provins. Hans rigdom er et hus og nogle rismarker, og dem kan han ikke tage med. Han kan bytte dem til flere ton ris, men den er dyr og tung at flytte. Med penge sælger han det hele for en sæk kaurisnegle og går. Skallerne rådner ikke, og rotter gider dem ikke. De er dog kun noget værd, hvis folk i den nye provins også tror på dem."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Guldet, der blev værdifuldt i Indien",
+   "text": "Harari beder os forestille os, at inderne var ligeglade med guld, da handlen med Middelhavet begyndte. Ved Middelhavet var det dyrt, så købmænd ville købe det billigt i Indien og sælge det hjemme. Efterspørgslen fik prisen til at stige i Indien, mens mere guld fik den til at falde ved Middelhavet. Hurtigt var priserne næsten ens. Inderne behøvede ikke at have nogen brug for guldet. Det var nok, at andre ville have det."
+  },
+  {
+   "k": "Taktik",
+   "t": "Lån tillid af nogen, kunden allerede stoler på",
+   "text": "Kongens stempel sparede skomageren for at veje sølvet. Han behøvede ikke at stole på den fremmede, kun på garantien. En ny kunde står i samme situation over for dig.",
+   "trin": [
+    "Skriv ned, hvad en ny kunde ikke selv kan kontrollere, før de køber.",
+    "Find en, der kan garantere for det, fx en kendt kunde eller en uafhængig måling.",
+    "Sæt garantien dér, hvor tvivlen opstår, og ikke kun på forsiden.",
+    "Få lov til at bruge navnet, og hold det, garantien lover."
+   ],
+   "citat": "the mark on the coin is the signature of some political authority that guarantees the coin’s value"
+  },
+  {
+   "k": "Taktik",
+   "t": "Vis, at andre allerede siger ja",
+   "text": "Penge kræver kun, at vi tror, at andre tror på dem. Den samme mekanisme får folk til at vælge det, andre har valgt. Den er kun ærlig, hvis de andre findes.",
+   "trin": [
+    "Saml de kunder, der ligner den næste kunde mest.",
+    "Skriv konkret, hvad de købte, og hvad der skete bagefter.",
+    "Vis det før prisen, når kunden overvejer dig.",
+    "Brug kun tal og udsagn, I kan dokumentere."
+   ],
+   "citat": "religion asks us to believe in something, money asks us to believe that other people believe in something"
+  },
+  {
+   "k": "Taktik",
+   "t": "Fjern regnestykket for kunden",
+   "text": "Byttehandlen gik i stå, fordi hver handel krævede en ny beregning. Et tilbud med mange varianter, tillæg og undtagelser gør det samme ved en kunde i dag.",
+   "trin": [
+    "Tæl, hvor mange valg kunden skal tage, før prisen er klar.",
+    "Saml dem i højst tre pakker med hver sin faste pris.",
+    "Brug den samme måleenhed i alle tre, så de kan sammenlignes.",
+    "Lad en udenforstående forklare forskellen, og ret, hvis det ikke lykkes."
+   ],
+   "citat": "every day the shoemaker and the apple grower will have to learn anew the relative prices of dozens of commodities"
+  },
+  {
+   "k": "Taktik",
+   "t": "Skriv listen over det, der ikke er til salg",
+   "text": "Harari beskriver, hvordan penge siver ind, hvor ære og loyalitet før satte grænsen. En virksomhed opdager tit først grænsen, når der ligger et godt tilbud på bordet. Så er det svært at tænke klart.",
+   "trin": [
+    "Skriv tre ting, I ikke vil gøre, uanset hvad det betaler.",
+    "Giv hver af dem et konkret eksempel fra jeres egen branche.",
+    "Aftal, hvem der skal spørges, hvis nogen vil fravige listen.",
+    "Tag listen frem, næste gang en stor ordre gør jer i tvivl."
+   ],
+   "citat": "Even if the market offers a good price, certain things just aren’t done."
+  },
+  {
+   "k": "Taktik",
+   "t": "Byg en relation, der holder uden betaling",
+   "text": "Penge får fremmede til at samarbejde, men tilliden ligger i mønten. Forsvinder pengene, forsvinder tilliden også. Et kundeforhold, der kun består af fakturaer, er derfor skrøbeligt.",
+   "trin": [
+    "Find de tre kunder, I helst vil beholde.",
+    "Spørg, om de ville ringe til jer om et problem, I ikke kan fakturere for.",
+    "Hjælp dem med én ting i år, som ikke står i aftalen.",
+    "Hold fast kontakt, også når der ikke er noget at sælge."
+   ],
+   "citat": "If they run out of coins, we run out of trust."
+  }
+ ]
+}

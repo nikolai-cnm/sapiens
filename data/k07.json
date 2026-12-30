@@ -1,0 +1,144 @@
+{
+ "nr": 7,
+ "t": "Skriften blev opfundet af bogholdere, og den lærte os at tænke i skuffer",
+ "orig": "Memory Overload",
+ "essence": "Store riger kræver flere tal, end en hjerne kan rumme. Skriften løste problemet, men den ændrede også vores måde at tænke på.",
+ "forklaring": [
+  "Mennesker kan spille fodbold med vildt fremmede, fordi alle har lært de samme regler. Reglerne er fri fantasi, men de er korte nok til at være i hovedet. Et rige kræver langt mere. Bier klarer sig uden advokater, fordi deres samfund ligger i generne. Vores orden er forestillet (imagined), så love og skikke skal læres på ny i hver generation. Ellers falder den sammen.",
+  "Et imperium skal holde styr på love, skatter, lagre, skibe og helligdage. Hjernen er et dårligt lager til det af tre grunde. Den har begrænset plads. Den dør med sin ejer, og det, der bliver fortalt videre, bliver hurtigt forvansket. Vigtigst er den tredje: Hjernen er tilpasset planter, dyr, steder og sladder. Ingen jæger havde brug for at huske, hvor mange frugter der hang på hvert træ.",
+  "Tal blev først afgørende, da store samfund skulle opkræve skat fra hundredtusinder. Derfor forblev menneskers netværk små og enkle i flere tusind år efter landbrugets begyndelse. Sumererne i det sydlige Mesopotamien løste problemet mellem 3500 og 3000 f.Kr. De opfandt et system til at gemme oplysninger uden for hovedet, og det kalder vi skrift.",
+  "Den første skrift var en delvis skrift (partial script). Den kunne holde styr på byg og gæld, men den kunne ikke gengive talesprog. Det generede ikke sumererne, for de ville netop klare det, talen ikke duede til. Fuld skrift (full script) kan gengive næsten alt, man kan sige. Kileskriften blev det mellem 3000 og 2500 f.Kr., og på nogenlunde samme tid fik Egypten hieroglyfferne. Siden fulgte Kina og Mellemamerika.",
+  "At skrive ned er kun halvdelen af opgaven. Man skal også kunne finde det igen, og det viste sig at være sværere end at opfinde skriften. Mange skriftsystemer er glemt, fordi kulturerne aldrig fik styr på arkivet. Sumer, Egypten, Kina og Inkariget skilte sig ud, fordi de fandt gode måder at ordne og genfinde på. De uddannede også skrivere, arkivarer og bogholdere.",
+  "Arkivet stiller andre krav end hjernen. I hovedet fører én tanke til den næste. I et arkiv skal hver ting ligge i sin egen skuffe. De, der passer skufferne, må derfor lære at tænke som et arkivskab. Harari mener, at det er skriftens vigtigste virkning på historien. Frie associationer og helhedstænkning er gradvist blevet afløst af opdeling og bureaukrati.",
+  "Før 800-tallet e.Kr. kom en ny delvis skrift med ti tegn, tallene fra 0 til 9. Den er blevet verdens dominerende sprog. Vil man påvirke en stat eller en virksomhed, må man lære at tale i tal. Selv fattigdom, lykke og ærlighed bliver oversat til tal, og fysikken kan næsten ikke længere forklares med ord.",
+  "Den slags skrift gør det muligt at tænke tanker, som hjernen ikke kan klare alene. En fysiker regner på tavlen og i computeren, og vigtige dele af tankegangen foregår dér. Til gengæld må fysikeren lægge den almindelige måde at tænke på til side. Det er samme bytte, som de første skrivere indgik i Mesopotamien, da de lærte at tænke i kataloger og tabeller.",
+  "Det seneste skridt er computerens skrift med kun to tegn, 0 og 1. Harari mener, at skriften begyndte som menneskets tjener og nu er på vej til at blive dets herre. Computere har svært ved at forstå, hvordan vi taler og drømmer, så vi lærer os selv at gøre det i tal. Forskere i kunstig intelligens forsøger at bygge en ny intelligens på skriften alene."
+ ],
+ "items": [
+  {
+   "k": "Historie",
+   "t": "Det første navn i historien er måske en bogholder",
+   "text": "På en lertavle fra byen Uruk, som er omkring 5.000 år gammel, står der: 29.086 mål byg, 37 måneder, Kushim. Det betyder sandsynligvis, at så meget byg blev modtaget over 37 måneder, og at Kushim skrev under. Måske er Kushim en titel. Hvis det er en person, kan det være det første navn i historien, vi kender. Den, der håber på visdom fra fortiden, bliver skuffet. De ældste tekster er regnskaber over skat, gæld og ejendom, og navnet tilhører ikke en profet eller en erobrer."
+  },
+  {
+   "k": "Historie",
+   "t": "Sumerernes opfindelse",
+   "text": "I det sydlige Mesopotamien gav sol og frugtbart mudder store høste, og byerne voksede. Til sidst var der for meget at huske. Mellem 3500 og 3000 f.Kr. fandt nogle ukendte sumerere på at trykke tegn i ler. Én slags tegn stod for tal, og en anden stod for mennesker, dyr, varer, steder og datoer. Sammen kunne de gemme mere, end nogen hjerne kan rumme. Sumererne regnede i både 6- og 10-talssystemer, og det er arven fra dem, der giver os 24 timer i døgnet og 360 grader i cirklen."
+  },
+  {
+   "k": "Historie",
+   "t": "Inkaernes knuder",
+   "text": "I Andesbjergene skrev man med snore. En quipu bestod af mange snore i forskellige farver, og på hver var der bundet knuder forskellige steder. En enkelt quipu kunne have hundredvis af snore og tusindvis af knuder. Med dem holdt inkaerne regnskab med skat og ejendom i et rige på 10 til 12 millioner mennesker. Det var delvis skrift (partial script), og mange ville slet ikke kalde det skrift. Kulturerne i Andesbjergene savnede aldrig en fuld udgave."
+  },
+  {
+   "k": "Historie",
+   "t": "Spanierne tør ikke stole på snorene",
+   "text": "Quipuerne var så præcise, at spanierne selv brugte dem i de første år efter erobringen af Sydamerika. Men de kunne ikke læse dem. De måtte stole på lokale eksperter, som let kunne snyde deres nye herrer. Da spanierne sad sikkert på magten, skiftede de derfor til latinsk skrift og tal. Kun få quipuer overlevede, og de fleste af dem kan ingen tyde længere. Et regnskabssystem, der havde styret et helt rige, gik tabt, fordi kunsten at læse det forsvandt."
+  },
+  {
+   "k": "Historie",
+   "t": "Skoledrengen, der fik bank af alle",
+   "text": "Arkæologer har fundet en skriveøvelse fra en skole i Mesopotamien, som er omkring 4.000 år gammel. En elev fortæller om sin dag. Læreren finder en fejl på hans tavle og slår ham med stokken. Han får også bank for at tale, for at rejse sig, for at gå ud og for at tage af øllet uden lov. Han får bank for at tale akkadisk i stedet for sumerisk og til sidst for sin grimme håndskrift. Sådan blev riget forsynet med folk, der kunne holde orden i papirerne."
+  },
+  {
+   "k": "Historie",
+   "t": "Tallene, der fik det forkerte navn",
+   "text": "Før 800-tallet e.Kr. blev der opfundet en skrift med ti tegn, fra 0 til 9. Vi kalder dem arabertal, men det var hinduerne, der fandt på dem. Araberne mødte systemet, da de invaderede Indien. De så, hvor nyttigt det var, forbedrede det og bragte det gennem Mellemøsten til Europa. Derfor fik de æren. Senere kom tegn for plus, minus og gange til. Arabere i dag bruger endda cifre, der ser helt anderledes ud end vores."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Fodbold med fremmede",
+   "text": "En hvalp ved fra fødslen, hvordan man leger slåskamp. Der findes ingen gener for fodbold. Alligevel kan en teenager gå ned på en skolegård og spille med ti medspillere og elleve modstandere, han aldrig har mødt. Det virker, fordi alle har lært de samme regler, og reglerne er så få, at de kan være i hovedet sammen med sange og indkøbslister. Problemet opstår, når det ikke er 22, men millioner, der skal spille sammen."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Bistadet uden advokater",
+   "text": "En hunlarve hos honningbien kan blive dronning eller arbejder, alt efter hvad den får at spise. Resten ligger i generne. Et bistade kan have høstere, sygeplejersker og rengøringsbier, men ingen har fundet en advokatbi. Der er ingen fare for, at bierne glemmer reglerne eller strejker for højere løn. Hammurabis børn arvede derimod ikke hans love med hans DNA. Han måtte lære dem lovene, og de måtte lære deres egne børn dem."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Svampen og sladderen",
+   "text": "Hjernen er god til det, jægere og samlere (foragers) havde brug for. De skulle huske, at en rynket gul svamp under et elmetræ om efteråret sandsynligvis er giftig, mens en lignende svamp under en eg om vinteren hjælper mod ondt i maven. De skulle også huske, hvem der var uvenner med hvem, så de vidste, hvem der ville hjælpe dem. Skattetal og restancer lå uden for det, evolutionen havde trænet dem til. Når de fleste hjerner får den slags, siger Harari, bliver de overbelastede eller falder i søvn."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Jakob, Esau og den forsvundne lertavle",
+   "text": "Harari beder os forestille os kongebyen Mari i 1776 f.Kr. Jakob siger, at han købte en hvedemark af Esau for 30 år siden. Esau siger, at den kun var lejet ud. De går til arkivet, hvor de bliver sendt fra den ene til den anden og til sidst står i et rum med tusindvis af lertavler. Hvordan finder man den rigtige? Er den, man finder, også den nyeste? Og hvis den ikke er der, har aftalen så aldrig eksisteret, eller er tavlen gået i opløsning i regnen?"
+  },
+  {
+   "k": "Eksempel",
+   "t": "Fra boliglån til Wagner",
+   "text": "Harari sidder i banken med sin ægtefælle for at skrive under på et boliglån. Lånet minder ham om deres første bolig, som minder ham om bryllupsrejsen til New Orleans, som minder ham om alligatorer, drager og Wagners Nibelungens Ring. Pludselig nynner han Siegfrieds tema for en forvirret bankmand. Sådan arbejder hjernen. I banken ligger boliglån i én skuffe og vielsesattester i en anden. Wagners musikdramaer er et mareridt for en arkivar, for er de musik eller teater?"
+  },
+  {
+   "k": "Eksempel",
+   "t": "Bibelen kunne klare sig uden skrift",
+   "text": "Den hebraiske Bibel, Iliaden, Mahabharata og den buddhistiske Tipitaka begyndte alle som mundtlige værker. De blev fortalt videre i mange generationer og ville have levet, også hvis ingen havde opfundet skriften. Sådan er det ikke med skattelister. De blev født sammen med den delvise skrift (partial script), og de to hører stadig sammen. Det kan man se i ethvert regneark, hvor kolonnerne ikke giver mening, hvis man læser dem højt."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Formlen, der får folk til at fryse",
+   "text": "Harari trykker en ligning fra relativitetsteorien og forudser, at de fleste læsere går i stå som et rådyr i lygterne fra en bil. Det er ikke et tegn på dumhed. Med få undtagelser kan menneskets hjerne ikke tænke sig igennem relativitet og kvantemekanik. Fysikere kan, fordi de lægger den almindelige tankegang væk og får hjælp udefra. En vigtig del af deres tænkning foregår på tavlen og i computeren og ikke i hovedet."
+  },
+  {
+   "k": "Taktik",
+   "t": "Få det ud af hovedet, før I vokser",
+   "text": "Samfundene kunne ikke vokse, så længe tallene skulle være i nogens hoved. Mange små firmaer rammer den samme grænse, når alt ligger hos ejeren.",
+   "trin": [
+    "Skriv en uge igennem ned, hver gang nogen må spørge dig om noget, kun du ved.",
+    "Vælg de fem spørgsmål, der kommer oftest.",
+    "Skriv svarene ét fast sted, som alle kan finde.",
+    "Henvis til stedet, næste gang nogen spørger, og ret svaret, hvis det ikke var nok."
+   ],
+   "citat": "Any information stored in a brain will be erased in less than a century."
+  },
+  {
+   "k": "Taktik",
+   "t": "Test, om en fremmed kan finde det igen",
+   "text": "Mange kulturer kunne skrive, men kun få kunne finde det skrevne igen. En delt mappe med tusind filer er det rum, Jakob og Esau stod i.",
+   "trin": [
+    "Vælg tre vigtige dokumenter, fx en kontrakt, et tilbud og et login.",
+    "Bed en kollega finde dem uden hjælp, og tag tid.",
+    "Aftal navn, dato og fast plads for den type, der tog længst.",
+    "Marker den nyeste version, og flyt de gamle væk."
+   ],
+   "citat": "just imprinting a document in clay is not enough to guarantee efficient, accurate and convenient data processing"
+  },
+  {
+   "k": "Taktik",
+   "t": "Lær selv at læse jeres knuder",
+   "text": "Spanierne brugte et system, som kun andre forstod, og de vidste, at de kunne blive snydt. Det samme gælder, når kun bureauet eller bogholderen kan læse tallene.",
+   "trin": [
+    "Skriv de systemer ned, hvor kun én udenforstående forstår, hvad der står.",
+    "Få vedkommende til at vise dig, hvor de tre vigtigste tal kommer fra.",
+    "Træk selv tallene næste måned, og sammenlign.",
+    "Sørg for, at firmaet selv ejer adgangen og data."
+   ],
+   "citat": "the native quipu experts could easily mislead and cheat their overlords"
+  },
+  {
+   "k": "Taktik",
+   "t": "Oversæt din idé til tal, før du beder om penge",
+   "text": "Stater og virksomheder træffer beslutninger i tallenes sprog. En god idé uden tal er på det forkerte sprog, når den når frem til den, der skal sige ja.",
+   "trin": [
+    "Skriv ideen i én sætning uden tal.",
+    "Find det ene tal, modtageren selv bliver målt på.",
+    "Regn forsigtigt ud, hvor meget ideen flytter det, og vis regnestykket.",
+    "Fortæl også, hvad tallet ikke fanger."
+   ],
+   "citat": "A person who wishes to influence the decisions of governments, organisations and companies must therefore learn to speak in numbers."
+  },
+  {
+   "k": "Taktik",
+   "t": "Giv de frie tanker et sted uden skuffer",
+   "text": "Arkivet kræver, at alt ligger i én skuffe. De gode forbindelser opstår, når boliglånet minder om drager. Begge måder at tænke på er nyttige, men de forstyrrer hinanden.",
+   "trin": [
+    "Sæt en time af om ugen uden skabelon og dagsorden.",
+    "Begynd med ét kundeproblem, og skriv alt ned, det minder dig om.",
+    "Vent til dagen efter med at sortere.",
+    "Læg den bedste forbindelse ind i jeres system som en konkret opgave."
+   ],
+   "citat": "In the brain, all data is freely associated."
+  }
+ ]
+}

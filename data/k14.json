@@ -1,0 +1,163 @@
+{
+ "nr": 14,
+ "t": "Videnskaben tog fart, da mennesker turde sige: Det ved vi ikke",
+ "orig": "The Discovery of Ignorance",
+ "essence": "Den videnskabelige revolution begyndte med en indrømmelse af, at vi mangler svar på de vigtigste spørgsmål. Da stater og rige folk så begyndte at betale for at finde dem, voksede menneskets magt som aldrig før.",
+ "forklaring": [
+  "En spansk bonde, der faldt i søvn i år 1000 og vågnede 500 år senere, ville have kunnet kende verden igen. En af Columbus' sømænd, der vågnede til lyden af en iPhone, ville have troet, at han var i himlen eller helvede. Siden år 1500 er verdens befolkning ifølge bogen blevet 14 gange større, produktionen 240 gange større og energiforbruget 115 gange større. Vi har været på månen, og siden 1945 har vi kunnet udslette os selv.",
+  "Harari forklarer det med et kredsløb. Forskning giver ny magt, magten giver flere penge, og nogle af pengene går tilbage til forskningen. Sådan havde herskere ikke tænkt før. De støttede præster, filosoffer og digtere for at bevare orden og viden. Ingen ventede, at de ville opfinde medicin eller våben eller få økonomien til at vokse.",
+  "Den moderne videnskab skiller sig ud på tre punkter. Den indrømmer, at den ikke ved alt, og Harari bruger det latinske ord ignoramus. Den samler observationer og binder dem sammen med matematik. Og den bruger sine teorier til at skaffe nye evner. Ældre traditioner mente, at alt vigtigt allerede var kendt. Manglede du et svar, spurgte du en klogere. Stod svaret ikke i skrifterne, var spørgsmålet ligegyldigt. Harari kalder derfor revolutionen en opdagelse af uvidenhed (ignorance).",
+  "Det giver et problem, for samfund hviler på fælles myter, og nu kan alt betvivles. Harari ser to udveje, og ingen af dem er videnskabelige. Man kan gøre en teori til endegyldig sandhed, som nazister og kommunister gjorde hver på sin måde. Eller man kan holde videnskaben udenfor og bygge på en tro, som den liberale humanisme gør med menneskets ukrænkelige værdi. Troen på selve teknologien og forskningen hjælper også med at holde sammen på os.",
+  "Matematikken blev videnskabens sprog. Newton kunne med tre enkle love forklare både æbler og stjerneskud. Mennesker og samfund er mere indviklede, så her blev statistikken løsningen. Den kan ikke sige, hvem der dør næste år, men den kan sige ret præcist, hvor mange. Metoden bredte sig fra forsikring til befolkningslære, og derfra byggede Darwin videre. I middelalderen lærte de studerende logik, grammatik og retorik. I dag må selv psykologistuderende begynde med statistik.",
+  "Francis Bacon skrev i 1620, at viden er magt. Harari udlægger det sådan, at en teori skal bedømmes på, hvad den sætter os i stand til. Koblingen mellem videnskab og teknologi er ny. Tidligere blev opfindelser mest gjort af håndværkere, der prøvede sig frem, og hære vandt på organisation og disciplin. Først med kapitalismen og industrien voksede forskning, industri og våben sammen.",
+  "Så begyndte folk at tro på fremskridt. Før lå guldalderen i fortiden, og den, der ville overskride menneskets grænser, endte som Ikaros. Nu blev lynet, fattigdommen og sygdommene til tekniske problemer, som kunne løses. Harari kalder det mest vidtgående mål for Gilgamesh-projektet (the Gilgamesh Project): forsøget på at overvinde døden. Han mener, at det er den videnskabelige revolutions vigtigste projekt.",
+  "Forskning koster dog mange penge, og de bliver som regel givet, fordi nogen håber på en politisk, økonomisk eller religiøs gevinst. Videnskaben kan fortælle, hvad der er, og hvad der kan lade sig gøre. Den kan ikke sige, hvad vi bør gøre, og heller ikke, hvilket projekt der er vigtigst. Det afgør religioner og ideologier. Vil man forstå, hvorfor vi endte med månelandinger og atombomber, må man derfor se på dem, der betalte. De næste kapitler handler om to af dem: imperierne og kapitalismen."
+ ],
+ "items": [
+  {
+   "k": "Historie",
+   "t": "Magellans tre år og Phileas Foggs 80 dage",
+   "text": "Før 1500-tallet havde intet menneske sejlet jorden rundt. I 1522 vendte Magellans ekspedition hjem til Spanien efter 72.000 kilometer. Turen tog tre år og kostede næsten hele besætningen livet, også Magellan selv. I 1873 kunne Jules Verne forestille sig, at en rig brite måske lige akkurat kunne klare det på 80 dage. I dag kan enhver med en middelklasseindkomst gøre det trygt på 48 timer. Harari bruger de tre rejser til at vise, hvor meget magt mennesker har fået på 500 år."
+  },
+  {
+   "k": "Historie",
+   "t": "Manden, der kiggede i en vanddråbe",
+   "text": "I det meste af historien kendte mennesker intet til 99,99 procent af alle organismer på jorden, nemlig mikroorganismerne. Vi har milliarder af dem i kroppen. Nogle hjælper os med at fordøje maden, og andre gør os syge. Først i 1674 så et menneske dem. Anton van Leeuwenhoek kiggede på en dråbe vand i sit hjemmelavede mikroskop og blev forbløffet over at finde en hel verden af små væsener. I de næste 300 år lærte vi at slå de fleste af de farligste smitsomme sygdomme ned, og i dag får vi bakterier til at lave medicin."
+  },
+  {
+   "k": "Historie",
+   "t": "Præsterne, der regnede døden ud",
+   "text": "I 1744 ville to skotske præster, Alexander Webster og Robert Wallace, oprette en fond til præsters enker og børn. De skulle vide, hvor mange præster der døde om året. De bad ikke Gud om svaret, men kontaktede matematikprofessoren Colin Maclaurin. Med blandt andet Edmond Halleys 50 år gamle dødstal fra Breslau nåede de frem til 27 dødsfald om året. De beregnede, at fonden ville eje 58.348 pund i 1765. Den endte på 58.347. Fonden hedder i dag Scottish Widows, og bogen sætter dens værdier til 100 milliarder pund."
+  },
+  {
+   "k": "Historie",
+   "t": "Lynet, der viste sig at være strøm",
+   "text": "I mange kulturer var lynet en vred guds hammer, som ramte syndere. Midt i 1700-tallet ville Benjamin Franklin teste, om det bare var elektrisk strøm. Han satte en drage op i tordenvejr, og det blev et af videnskabens mest berømte forsøg. Sammen med det, han i forvejen vidste om elektricitet, gjorde resultatet ham i stand til at opfinde lynaflederen. Harari skriver, at han afvæbnede guderne. En straf fra himlen var blevet til et teknisk problem med en teknisk løsning."
+  },
+  {
+   "k": "Historie",
+   "t": "Forskerne bliver hentet til fronten",
+   "text": "Da Første Verdenskrig kørte fast i skyttegravene, bad begge sider forskerne om hjælp. Ud af laboratorierne kom kampfly, giftgas, kampvogne og ubåde. I Anden Verdenskrig håbede mange tyskere til det sidste på mirakelvåben som V-2-raketten. Imens byggede amerikanerne atombomben. Da den var klar, havde Tyskland overgivet sig, men Japan kæmpede videre. Generalerne sagde til præsident Truman, at en invasion ville koste en million amerikanske soldater livet. Han valgte bomben. To uger og to bomber senere overgav Japan sig."
+  },
+  {
+   "k": "Historie",
+   "t": "Gilgamesh og ormen",
+   "text": "I den ældste myte, vi har bevaret, mister kong Gilgamesh af Uruk sin bedste ven, Enkidu. Han sidder ved liget i mange dage, indtil han ser en orm falde ud af vennens næsebor. Rædselsslagen beslutter han, at han selv aldrig vil dø. Han rejser til verdens ende, dræber løver, kæmper mod skorpionmænd og finder vej til underverdenen. Alligevel kommer han tomhændet hjem. Han har lært, at guderne gjorde døden til menneskets skæbne. Moderne forskere er ikke enige. De ser døden som en række tekniske fejl, der kan rettes."
+  },
+  {
+   "k": "Historie",
+   "t": "Kongen, der døde af et sår i skulderen",
+   "text": "I 1199 blev Richard Løvehjerte ramt af en pil i venstre skulder. I dag ville det være en mindre skade. Dengang fandtes der hverken antibiotika eller ordentlig sterilisering, så der gik betændelse og koldbrand i såret. Den eneste behandling var at skære lemmet af, og det kan man ikke med en skulder. To uger senere døde han i store smerter. Så sent som ved Waterloo i 1815 lå der bunker af afsavede arme og ben ved felthospitalerne. Tømrere og slagtere blev sat til at hjælpe lægerne, fordi de kunne bruge en sav."
+  },
+  {
+   "k": "Historie",
+   "t": "Dronning Eleanors seksten børn",
+   "text": "Kong Edward 1. af England og dronning Eleanor kunne give deres børn det bedste, middelalderen havde: slotte, mad, varme og læger. Mellem 1255 og 1284 fik de ifølge kilderne 16 børn. Ti af dem døde som børn, så forældrene mistede i gennemsnit et barn hvert tredje år. Kun tre af de 16 blev over 40 år. Den yngste, Edward, var den første dreng, der overlevede barndommen, og han blev konge. Hans kone, Isabella af Frankrig, fik ham myrdet, da han var 43."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Et slagskib på Columbus' tid",
+   "text": "Harari forestiller sig, at et moderne slagskib bliver sendt tilbage til Columbus. På få sekunder kunne det skyde hans tre skibe til pindebrænde og bagefter sænke alle stormagters flåder uden en ridse. Fem moderne fragtskibe kunne have sejlet med al den last, hele verdens handelsflåder havde ombord. En computer kunne rumme hver eneste bog i alle middelalderens biblioteker. En stor bank har i dag flere penge end alle de førmoderne kongeriger tilsammen. Så stort er springet på 500 år."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Bonden, der spurgte om edderkopper",
+   "text": "En bonde i Yorkshire i 1200-tallet vil vide, hvor mennesket kommer fra. Han spørger præsten, for svaret står i Bibelen. Hvis han vil vide, hvordan edderkopper spinder, kan præsten ikke hjælpe. Det ser ingen som en mangel ved kristendommen. Havde det været vigtigt, ville Gud have skrevet det. Sådan kunne en tradition undvære svar uden at føle sig uvidende. Den moderne videnskab siger noget andet, nemlig at vi alle sammen kan mangle svar på det allervigtigste, for eksempel hvordan hjernen skaber bevidsthed."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Profeternes segl og biologen uden segl",
+   "text": "Muhammed begyndte med at kritisere araberne for at leve i uvidenhed om den guddommelige sandhed. Men ganske hurtigt sagde han, at han selv kendte hele sandheden, og tilhængerne kaldte ham profeternes segl. Efter ham var der ikke brug for flere åbenbaringer. Harari nævner det som et typisk forløb, når nogen udfordrer en gammel tradition. Darwin kaldte sig aldrig biologernes segl. Evolutionsteorien står meget stærkt, men forskerne er enige om, at den skal ændres eller droppes, hvis der kommer beviser imod den."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Krudtet, der blev til fyrværkeri",
+   "text": "Så vidt vi ved, opfandt daoistiske alkymister krudtet ved et tilfælde, mens de ledte efter livets eliksir. Man skulle tro, at det gjorde Kina til verdens hersker. I stedet blev det mest brugt til fyrværkeri. Selv da mongolerne var ved at løbe Song-riget over ende, satte ingen kejser forskere til at udvikle et supervåben. Der gik omkring 600 år, før kanoner blev afgørende i krig. Hverken konger, lærde eller købmænd havde tænkt på, at ny våbenteknologi kunne redde dem eller gøre dem rige."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Scipio kunne have slået Konstantin",
+   "text": "Romerhæren var sin tids bedste, men dens våben var ikke bedre end modstandernes. Den vandt på organisation, disciplin og mange soldater, og våbnene var næsten de samme i århundreder. Den romerske general Scipio, der jævnede Karthago med jorden, kunne derfor have haft en rimelig chance mod Konstantins hær 500 år senere. Sæt så Napoleon og hans dygtige soldater op mod en moderne panserbrigade. De ville ikke have en chance. Forskellen er, at hære i dag bygger på forskning."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Tømreren uden udviklingsafdeling",
+   "text": "Før 1500 byggede vognmagere de samme vogne af de samme materialer år efter år. Ingen lagde en del af overskuddet til side for at udvikle en ny model. Når en vogn blev bedre, skyldtes det som regel en snild lokal tømrer, der aldrig havde set et universitet og måske ikke engang kunne læse. De lærde kunne til gengæld ikke se, hvad deres viden skulle bruges til i et værksted. Helt op til år 1800 betalte de fleste herskere og forretningsfolk ikke for forskning i fysik eller biologi."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Krukken med olie til 300 denarer",
+   "text": "Kort før korsfæstelsen salver en kvinde Jesus med en olie, der er 300 denarer værd. Disciplene skælder ud, for pengene kunne være givet til de fattige. Jesus forsvarer hende og siger, at de fattige vil man altid have. I dag er færre og færre enige med ham i det, også blandt kristne. Fattigdom bliver set som et problem, der kan løses. Harari mener, at den sociale fattigdom måske aldrig forsvinder. Men i mange lande er den fattigdom, som folk dør af, allerede fortid."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Børnene, der overlever",
+   "text": "I 1600-tallets England døde 150 ud af 1.000 nyfødte i deres første år, og en tredjedel af alle børn var døde, før de fyldte 15. I dag dør fem ud af 1.000 engelske børn i det første år og syv ud af 1.000 inden 15. Den gennemsnitlige levetid lå før på 25 til 40 år. Bogen sætter den nu til omkring 67 år i hele verden og 80 i de rige lande. Den største sejr over døden er altså vundet blandt børnene."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Hvem får millionen, Slughorn eller Sprout?",
+   "text": "To lige dygtige biologer søger en million dollar. Professor Slughorn vil undersøge en yversygdom, der sænker mælkeydelsen med 10 procent. Professor Sprout vil undersøge, om køer lider, når de mister deres kalve. Videnskaben kan ikke afgøre, hvem der skal have pengene. I praksis vinder Slughorn, fordi mejeribranchen har mere magt end dyreværnsfolk. Harari foreslår drillende, at Sprout skriver, at triste køer giver mindre mælk, og at der er et marked på 250 millioner dollar for psykofarmaka til kvæg."
+  },
+  {
+   "k": "Taktik",
+   "t": "Begynd mødet med det, I ikke ved",
+   "text": "Middelalderens traditioner manglede ikke svar, for de spørgsmål, de ikke kunne besvare, blev kaldt ligegyldige. Det sker også i virksomheder: »Det kan man ikke måle« betyder tit, at ingen har prøvet.",
+   "trin": [
+    "Bed alle skrive ét vigtigt spørgsmål, som ingen i rummet kan svare på.",
+    "Vælg det, der ville ændre mest, hvis I kendte svaret.",
+    "Aftal den mindste undersøgelse, der gør jer klogere.",
+    "Sæt en dato, hvor svaret bliver lagt frem, også hvis det er pinligt."
+   ],
+   "citat": "The willingness to admit ignorance has made modern science more dynamic, supple and inquisitive"
+  },
+  {
+   "k": "Taktik",
+   "t": "Forudsig gruppen, når du ikke kan forudsige den enkelte",
+   "text": "De skotske præster kunne ikke vide, hvem der døde næste år, men de kunne regne ud hvor mange. På samme måde kan du ikke vide, om netop denne kunde køber. Ud af hundrede henvendelser kan du komme tæt på.",
+   "trin": [
+    "Find tallene for de seneste hundrede henvendelser.",
+    "Regn ud, hvor mange der blev til møder, og hvor mange der købte.",
+    "Brug andelene til at lægge budget for næste kvartal.",
+    "Sammenlign med det virkelige tal, og ret modellen i stedet for at bortforklare forskellen."
+   ],
+   "citat": "it was possible to predict with great accuracy the average outcome of many similar events"
+  },
+  {
+   "k": "Taktik",
+   "t": "Spørg, hvad en ny viden sætter dig i stand til",
+   "text": "Bacons idé var at koble viden sammen med handling. En rapport kan være helt korrekt og alligevel ikke flytte noget, fordi ingen gør noget anderledes bagefter.",
+   "trin": [
+    "Skriv den beslutning ned, som analysen skal hjælpe med, før du bestiller den.",
+    "Bestem, hvad I gør ved et højt tal, og hvad I gør ved et lavt.",
+    "Er svaret det samme i begge tilfælde, så drop analysen.",
+    "Notér bagefter, hvad I faktisk ændrede."
+   ],
+   "citat": "The real test is utility."
+  },
+  {
+   "k": "Taktik",
+   "t": "Led efter krudtet, I bruger til fyrværkeri",
+   "text": "Kineserne havde krudtet i hundredvis af år, før det blev afgørende i krig, fordi ingen tænkte på at bruge det sådan. En virksomhed kan også ligge inde med noget værdifuldt, som kun bliver brugt til småting.",
+   "trin": [
+    "Lav en liste over data, optagelser og metoder, som I allerede har.",
+    "Skriv ved hver, hvad den bliver brugt til i dag.",
+    "Lad en, der ikke arbejder med den, foreslå tre andre anvendelser.",
+    "Giv én person ansvar og tid til at afprøve den bedste."
+   ],
+   "citat": "the Chinese used the new compound mainly for firecrackers"
+  },
+  {
+   "k": "Taktik",
+   "t": "Følg pengene, før du stoler på undersøgelsen",
+   "text": "Forskning bliver som regel betalt af nogen, der håber på en bestemt nytte. Resultatet kan godt være rigtigt. Men pengene bestemmer, hvilke spørgsmål der bliver stillet, og hvilke der aldrig bliver.",
+   "trin": [
+    "Find ud af, hvem der har betalt, og hvad de sælger.",
+    "Skriv det spørgsmål ned, som undersøgelsen ikke stiller.",
+    "Led efter en kilde, der er betalt af en anden slags afsender.",
+    "Når du selv bruger tallet, så skriv, hvor det kommer fra."
+   ],
+   "citat": "Most scientific studies are funded because somebody believes they can help attain some political, economic or religious goal."
+  }
+ ]
+}

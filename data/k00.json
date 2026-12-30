@@ -1,0 +1,43 @@
+{
+ "nr": 0,
+ "t": "Hele historien på én side, fra Big Bang til i dag",
+ "orig": "Timeline of History",
+ "essence": "Mennesket kom sent til. Først for 70.000 år siden begyndte det, Harari kalder historie, og tre revolutioner har formet den siden.",
+ "forklaring": [
+  "Bogen åbner med en tidslinje, og den er god at have ved hånden, når du læser videre. Alle årstal er regnet i år før nu, så 12.000 betyder for 12.000 år siden. Tallene er afrundede og er dem, der står i bogen.",
+  "Tidslinjen begynder med fysik for 13,5 milliarder år siden. Kemien følger kort efter, og biologien begynder for 3,8 milliarder år siden, da de første organismer opstår. Historien begynder først for 70.000 år siden. Det er her, sapiens får et sprog, der kan handle om ting, som ikke findes (fictive language).",
+  "Derefter er der tre store vendepunkter. Den kognitive revolution (Cognitive Revolution) satte historien i gang for 70.000 år siden. Landbrugsrevolutionen (Agricultural Revolution) satte fart på den for 12.000 år siden. Den videnskabelige revolution (Scientific Revolution) begyndte for kun 500 år siden. Bogens fire dele følger de tre revolutioner. Den tredje del handler om, hvordan verden blev samlet undervejs."
+ ],
+ "items": [
+  {
+   "k": "Eksempel",
+   "t": "Før mennesket: 13,5 milliarder til 6 millioner år siden",
+   "text": "For 13,5 milliarder år siden opstår stof og energi, og derefter atomer og molekyler. Jorden dannes for 4,5 milliarder år siden. De første organismer kommer for 3,8 milliarder år siden. For 6 millioner år siden lever den sidste fælles formoder til mennesker og chimpanser."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Mange slags mennesker: 2,5 millioner til 200.000 år siden",
+   "text": "Slægten Homo udvikler sig i Afrika for 2,5 millioner år siden, og de første stenredskaber dukker op. For 2 millioner år siden breder mennesker sig til Eurasien og udvikler sig til forskellige arter. Neandertalerne opstår i Europa og Mellemøsten for 500.000 år siden. For 300.000 år siden bruger mennesker ild til daglig. Homo sapiens opstår i Østafrika for 200.000 år siden."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Den kognitive revolution: 70.000 til 13.000 år siden",
+   "text": "For 70.000 år siden får sapiens det sprog, der gør fiktion mulig, og arten breder sig ud af Afrika. For 45.000 år siden når den Australien, og kontinentets store dyr uddør. Neandertalerne forsvinder for 30.000 år siden. For 16.000 år siden kommer sapiens til Amerika, og også dér uddør de store dyr. For 13.000 år siden uddør Homo floresiensis, og sapiens er den eneste menneskeart tilbage."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Landbrug, riger og religioner: 12.000 til 1.400 år siden",
+   "text": "For 12.000 år siden begynder mennesker at holde husdyr, dyrke planter og bo fast. De første kongeriger, skriften og pengene kommer for 5.000 år siden. Sargons akkadiske rige er det første imperium for 4.250 år siden. For 2.500 år siden opfindes mønten, Perserriget vil styre til gavn for alle mennesker, og buddhismen vil befri alle væsener fra lidelse. For 2.000 år siden følger Han-riget i Kina, Romerriget og kristendommen, og for 1.400 år siden kommer islam."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Videnskab og industri: de seneste 500 år",
+   "text": "For 500 år siden begynder den videnskabelige revolution. Mennesker indrømmer, at der er noget, de ikke ved, og får hidtil uset magt. Europæerne begynder at erobre Amerika og havene, hele kloden bliver én historisk scene, og kapitalismen vokser frem. For 200 år siden følger den industrielle revolution. Stat og marked overtager familiens og lokalsamfundets rolle, og planter og dyr uddør i stort tal."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Nutiden og spørgsmålet om fremtiden",
+   "text": "I nutiden forlader mennesker jordens grænser, og atomvåben truer menneskehedens overlevelse. Organismer bliver i stigende grad formet af intelligent design (intelligent design) frem for naturlig udvælgelse. Om fremtiden stiller tidslinjen kun spørgsmål: Bliver intelligent design livets grundprincip? Og bliver Homo sapiens afløst af overmennesker?"
+  }
+ ]
+}
