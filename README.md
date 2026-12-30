@@ -15,3 +15,7 @@ Taktikkerne er udledt af bogens pointer. Harari skriver historie og giver sjæld
 Ret i en JSON-fil, kør `python3 build.py`, og push til `main`.
 
 Uofficiel læsenote skrevet med egne ord. Rettighederne til bogen og citaterne tilhører forfatteren og forlaget.
+
+## Stil spørgsmål
+
+Knappen nederst til højre er et chatfelt, der hentes fra https://bogchat.vercel.app og kræver en adgangskode. Koden til det ligger ikke i dette repo.
